@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-24T12:29:19.078655+00:00",
+ "fetched": "2026-12-25T12:15:26.135843+00:00",
  "accounts": [
   {
    "platform": "tiktok",
    "username": "dnevnik_nekodera",
-   "followersCount": 149,
+   "followersCount": 150,
    "isActive": true,
    "metadata": {
     "scope": "user.info.basic,biz.spark.auth,comment.list,message.list.send,user.info.profile,user.info.username,user.insights,video.insights,biz.brand.insights,comment.list.manage,discovery.search.words,user.info.stats,video.publish,video.upload,message.list.manage,message.list.read,user.account.type,video.list",
@@ -15,17 +15,17 @@
      "id": "-000s5HIP-UdkCSHeCP_Hh1VULM4tHdjwq2P",
      "username": "dnevnik_nekodera",
      "extraData": {
-      "likesCount": 31279,
+      "likesCount": 31487,
       "videoCount": 66,
       "followingCount": 2,
       "isBusinessAccount": false
      },
-     "followersCount": 149,
+     "followersCount": 150,
      "displayName": "Дневник Некодера",
-     "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/16b4b50bd0dc6b14701576d310c45756~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=db62aa66&x-expires=1798275600&x-signature=c7b1Hj9eFBKE6VIg4HJ4HkxIUk0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+     "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/16b4b50bd0dc6b14701576d310c45756~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=2b233854&x-expires=1798354800&x-signature=6L4QCn6ZWcKgLuLiCFH09ppatgw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=sg1",
      "profileUrl": "https://tiktok.com/@dnevnik_nekodera"
     },
-    "lastTokenRefreshAt": "2026-12-24T02:18:46.747Z",
+    "lastTokenRefreshAt": "2026-12-25T04:38:08.724Z",
     "refreshEnqueuedAt": "2026-11-14T11:21:49.394Z"
    }
   }
@@ -38,7 +38,7 @@
    "totalPosts": 66,
    "publishedPosts": 66,
    "scheduledPosts": 0,
-   "lastSync": "2026-12-24T10:18:21.947Z",
+   "lastSync": "2026-12-25T08:40:12.574Z",
    "dataStaleness": {
     "staleAccountCount": 1,
     "syncTriggered": true
@@ -56,10 +56,10 @@
     "platform": "tiktok",
     "username": "dnevnik_nekodera",
     "displayName": "Дневник Некодера",
-    "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/16b4b50bd0dc6b14701576d310c45756~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=db62aa66&x-expires=1798275600&x-signature=c7b1Hj9eFBKE6VIg4HJ4HkxIUk0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+    "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/16b4b50bd0dc6b14701576d310c45756~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=2b233854&x-expires=1798354800&x-signature=6L4QCn6ZWcKgLuLiCFH09ppatgw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=sg1",
     "profileId": "6aefc38eb7cfe9e3f9486228",
-    "followersCount": 149,
-    "followersLastUpdated": "2026-12-24T09:00:53.995Z"
+    "followersCount": 150,
+    "followersLastUpdated": "2026-12-25T07:55:52.375Z"
    }
   ],
   "hasAnalyticsAccess": true
@@ -74,7 +74,7 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 744,
+    "reach": 745,
     "likes": 42,
     "comments": 1,
     "shares": 13,
@@ -83,24 +83,24 @@
     "views": 745,
     "follows": 0,
     "igReelsAvgWatchTime": 5430,
-    "igReelsVideoViewTotalTime": 8063000,
+    "igReelsVideoViewTotalTime": 8074000,
     "reelsSkipRate": 0,
-    "completionRate": 0.4626,
+    "completionRate": 0.4624,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
      "sound": 0,
      "follow": 0.003,
-     "forYou": 0.953,
+     "forYou": 0.951,
      "other": 0.015,
-     "personalProfile": 0.027,
-     "search": 0.002
+     "personalProfile": 0.028,
+     "search": 0.003
     },
     "audienceTypes": {
-     "follower": 0.02,
      "newViewer": 0.17,
      "nonFollower": 0.98,
-     "returnViewer": 0.83
+     "returnViewer": 0.83,
+     "follower": 0.02
     },
     "audienceCountries": {
      "RU": 0.212,
@@ -122,8 +122,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 8.2,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "engagementRate": 8.19,
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -134,7 +134,7 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 744,
+      "reach": 745,
       "likes": 42,
       "comments": 1,
       "shares": 13,
@@ -143,24 +143,24 @@
       "views": 745,
       "follows": 0,
       "igReelsAvgWatchTime": 5430,
-      "igReelsVideoViewTotalTime": 8063000,
+      "igReelsVideoViewTotalTime": 8074000,
       "reelsSkipRate": 0,
-      "completionRate": 0.4626,
+      "completionRate": 0.4624,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
        "sound": 0,
        "follow": 0.003,
-       "forYou": 0.953,
+       "forYou": 0.951,
        "other": 0.015,
-       "personalProfile": 0.027,
-       "search": 0.002
+       "personalProfile": 0.028,
+       "search": 0.003
       },
       "audienceTypes": {
-       "follower": 0.02,
        "newViewer": 0.17,
        "nonFollower": 0.98,
-       "returnViewer": 0.83
+       "returnViewer": 0.83,
+       "follower": 0.02
       },
       "audienceCountries": {
        "RU": 0.212,
@@ -182,8 +182,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 8.2,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "engagementRate": 8.19,
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7710303604304825620?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -227,22 +227,22 @@
     "igReelsAvgWatchTime": 3960,
     "igReelsVideoViewTotalTime": 4222000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5362,
+    "completionRate": 0.5356,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
      "follow": 0.006,
-     "forYou": 0.958,
-     "other": 0.01,
+     "forYou": 0.957,
+     "other": 0.011,
      "personalProfile": 0.025,
-     "search": 0.001
+     "search": 0.001,
+     "sound": 0
     },
     "audienceTypes": {
+     "follower": 0.01,
      "newViewer": 0.18,
      "nonFollower": 0.99,
-     "returnViewer": 0.82,
-     "follower": 0.01
+     "returnViewer": 0.82
     },
     "audienceCountries": {
      "RU": 0.279,
@@ -253,8 +253,8 @@
      "BR": 0.045,
      "BY": 0.04,
      "NL": 0.031,
-     "AU": 0.024,
      "LT": 0.024,
+     "AU": 0.024,
      "other": 0.255
     },
     "retentionCurve": {},
@@ -265,7 +265,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 11.04,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -287,22 +287,22 @@
       "igReelsAvgWatchTime": 3960,
       "igReelsVideoViewTotalTime": 4222000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5362,
+      "completionRate": 0.5356,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
        "follow": 0.006,
-       "forYou": 0.958,
-       "other": 0.01,
+       "forYou": 0.957,
+       "other": 0.011,
        "personalProfile": 0.025,
-       "search": 0.001
+       "search": 0.001,
+       "sound": 0
       },
       "audienceTypes": {
+       "follower": 0.01,
        "newViewer": 0.18,
        "nonFollower": 0.99,
-       "returnViewer": 0.82,
-       "follower": 0.01
+       "returnViewer": 0.82
       },
       "audienceCountries": {
        "RU": 0.279,
@@ -313,8 +313,8 @@
        "BR": 0.045,
        "BY": 0.04,
        "NL": 0.031,
-       "AU": 0.024,
        "LT": 0.024,
+       "AU": 0.024,
        "other": 0.255
       },
       "retentionCurve": {},
@@ -325,7 +325,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 11.04,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7710303470326222101?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -358,7 +358,7 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 1835,
+    "reach": 1836,
     "likes": 79,
     "comments": 0,
     "shares": 25,
@@ -366,30 +366,30 @@
     "clicks": 0,
     "views": 1836,
     "follows": 1,
-    "igReelsAvgWatchTime": 6440,
-    "igReelsVideoViewTotalTime": 24772000,
+    "igReelsAvgWatchTime": 6450,
+    "igReelsVideoViewTotalTime": 24800000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5206,
+    "completionRate": 0.5205,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "other": 0.007,
+     "personalProfile": 0.008,
+     "search": 0,
      "sound": 0,
      "follow": 0.003,
-     "forYou": 0.983,
-     "other": 0.007,
-     "personalProfile": 0.007,
-     "search": 0
+     "forYou": 0.982
     },
     "audienceTypes": {
-     "returnViewer": 0.8,
      "follower": 0.01,
      "newViewer": 0.2,
-     "nonFollower": 0.99
+     "nonFollower": 0.99,
+     "returnViewer": 0.8
     },
     "audienceCountries": {
-     "RU": 0.223,
+     "RU": 0.224,
      "US": 0.112,
-     "BY": 0.086,
+     "BY": 0.087,
      "UA": 0.084,
      "GB": 0.06,
      "DE": 0.054,
@@ -397,7 +397,7 @@
      "NL": 0.039,
      "KZ": 0.025,
      "IR": 0.023,
-     "other": 0.251
+     "other": 0.249
     },
     "retentionCurve": {},
     "replays": 0,
@@ -406,8 +406,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 5.89,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "engagementRate": 5.88,
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -418,7 +418,7 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 1835,
+      "reach": 1836,
       "likes": 79,
       "comments": 0,
       "shares": 25,
@@ -426,30 +426,30 @@
       "clicks": 0,
       "views": 1836,
       "follows": 1,
-      "igReelsAvgWatchTime": 6440,
-      "igReelsVideoViewTotalTime": 24772000,
+      "igReelsAvgWatchTime": 6450,
+      "igReelsVideoViewTotalTime": 24800000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5206,
+      "completionRate": 0.5205,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "other": 0.007,
+       "personalProfile": 0.008,
+       "search": 0,
        "sound": 0,
        "follow": 0.003,
-       "forYou": 0.983,
-       "other": 0.007,
-       "personalProfile": 0.007,
-       "search": 0
+       "forYou": 0.982
       },
       "audienceTypes": {
-       "returnViewer": 0.8,
        "follower": 0.01,
        "newViewer": 0.2,
-       "nonFollower": 0.99
+       "nonFollower": 0.99,
+       "returnViewer": 0.8
       },
       "audienceCountries": {
-       "RU": 0.223,
+       "RU": 0.224,
        "US": 0.112,
-       "BY": 0.086,
+       "BY": 0.087,
        "UA": 0.084,
        "GB": 0.06,
        "DE": 0.054,
@@ -457,7 +457,7 @@
        "NL": 0.039,
        "KZ": 0.025,
        "IR": 0.023,
-       "other": 0.251
+       "other": 0.249
       },
       "retentionCurve": {},
       "replays": 0,
@@ -466,8 +466,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 5.89,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "engagementRate": 5.88,
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7710303334456053013?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -515,18 +515,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "forYou": 0.945,
      "other": 0.003,
      "personalProfile": 0.031,
      "search": 0.006,
      "sound": 0,
-     "follow": 0.015
+     "follow": 0.015,
+     "forYou": 0.945
     },
     "audienceTypes": {
-     "newViewer": 0.21,
      "nonFollower": 0.96,
      "returnViewer": 0.79,
-     "follower": 0.04
+     "follower": 0.04,
+     "newViewer": 0.21
     },
     "audienceCountries": {
      "RU": 0.243,
@@ -549,7 +549,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 16.59,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -575,18 +575,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "forYou": 0.945,
        "other": 0.003,
        "personalProfile": 0.031,
        "search": 0.006,
        "sound": 0,
-       "follow": 0.015
+       "follow": 0.015,
+       "forYou": 0.945
       },
       "audienceTypes": {
-       "newViewer": 0.21,
        "nonFollower": 0.96,
        "returnViewer": 0.79,
-       "follower": 0.04
+       "follower": 0.04,
+       "newViewer": 0.21
       },
       "audienceCountries": {
        "RU": 0.243,
@@ -609,7 +609,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 16.59,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7710298545999498516?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -657,18 +657,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "personalProfile": 0.048,
+     "search": 0,
      "sound": 0,
      "follow": 0.039,
      "forYou": 0.91,
-     "other": 0.003,
-     "personalProfile": 0.048,
-     "search": 0
+     "other": 0.003
     },
     "audienceTypes": {
-     "follower": 0.06,
      "newViewer": 0.23,
      "nonFollower": 0.94,
-     "returnViewer": 0.77
+     "returnViewer": 0.77,
+     "follower": 0.06
     },
     "audienceCountries": {
      "RU": 0.215,
@@ -691,7 +691,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 9.7,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -717,18 +717,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "personalProfile": 0.048,
+       "search": 0,
        "sound": 0,
        "follow": 0.039,
        "forYou": 0.91,
-       "other": 0.003,
-       "personalProfile": 0.048,
-       "search": 0
+       "other": 0.003
       },
       "audienceTypes": {
-       "follower": 0.06,
        "newViewer": 0.23,
        "nonFollower": 0.94,
-       "returnViewer": 0.77
+       "returnViewer": 0.77,
+       "follower": 0.06
       },
       "audienceCountries": {
        "RU": 0.215,
@@ -751,7 +751,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 9.7,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7709932842519678260?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -795,16 +795,16 @@
     "igReelsAvgWatchTime": 5390,
     "igReelsVideoViewTotalTime": 3242000,
     "reelsSkipRate": 0,
-    "completionRate": 0.6123,
+    "completionRate": 0.613,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "personalProfile": 0.028,
+     "other": 0,
+     "personalProfile": 0.03,
      "search": 0.005,
      "sound": 0,
      "follow": 0.03,
-     "forYou": 0.937,
-     "other": 0
+     "forYou": 0.935
     },
     "audienceTypes": {
      "nonFollower": 0.96,
@@ -813,10 +813,10 @@
      "newViewer": 0.24
     },
     "audienceCountries": {
-     "RU": 0.256,
+     "RU": 0.257,
      "US": 0.103,
      "GB": 0.073,
-     "UA": 0.062,
+     "UA": 0.061,
      "BY": 0.055,
      "DE": 0.05,
      "NL": 0.04,
@@ -833,7 +833,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 6.41,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -855,16 +855,16 @@
       "igReelsAvgWatchTime": 5390,
       "igReelsVideoViewTotalTime": 3242000,
       "reelsSkipRate": 0,
-      "completionRate": 0.6123,
+      "completionRate": 0.613,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "personalProfile": 0.028,
+       "other": 0,
+       "personalProfile": 0.03,
        "search": 0.005,
        "sound": 0,
        "follow": 0.03,
-       "forYou": 0.937,
-       "other": 0
+       "forYou": 0.935
       },
       "audienceTypes": {
        "nonFollower": 0.96,
@@ -873,10 +873,10 @@
        "newViewer": 0.24
       },
       "audienceCountries": {
-       "RU": 0.256,
+       "RU": 0.257,
        "US": 0.103,
        "GB": 0.073,
-       "UA": 0.062,
+       "UA": 0.061,
        "BY": 0.055,
        "DE": 0.05,
        "NL": 0.04,
@@ -893,7 +893,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 6.41,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7709932694087486740?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -934,38 +934,38 @@
     "clicks": 0,
     "views": 188,
     "follows": 0,
-    "igReelsAvgWatchTime": 5050,
+    "igReelsAvgWatchTime": 5030,
     "igReelsVideoViewTotalTime": 2173000,
     "reelsSkipRate": 0,
-    "completionRate": 0.4256,
+    "completionRate": 0.4259,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.03,
-     "forYou": 0.877,
+     "forYou": 0.873,
      "other": 0.009,
-     "personalProfile": 0.042,
-     "search": 0.042,
-     "sound": 0
+     "personalProfile": 0.044,
+     "search": 0.044,
+     "sound": 0,
+     "follow": 0.03
     },
     "audienceTypes": {
-     "nonFollower": 0.97,
-     "returnViewer": 0.76,
      "follower": 0.03,
-     "newViewer": 0.24
+     "newViewer": 0.24,
+     "nonFollower": 0.97,
+     "returnViewer": 0.76
     },
     "audienceCountries": {
-     "RU": 0.235,
+     "RU": 0.236,
      "US": 0.116,
-     "UA": 0.084,
+     "UA": 0.083,
      "BY": 0.063,
      "GB": 0.06,
      "NL": 0.056,
      "DE": 0.051,
      "ES": 0.028,
+     "SE": 0.023,
      "LT": 0.023,
-     "FR": 0.021,
-     "other": 0.263
+     "other": 0.261
     },
     "retentionCurve": {},
     "replays": 0,
@@ -975,7 +975,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 6.91,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -994,38 +994,38 @@
       "clicks": 0,
       "views": 188,
       "follows": 0,
-      "igReelsAvgWatchTime": 5050,
+      "igReelsAvgWatchTime": 5030,
       "igReelsVideoViewTotalTime": 2173000,
       "reelsSkipRate": 0,
-      "completionRate": 0.4256,
+      "completionRate": 0.4259,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.03,
-       "forYou": 0.877,
+       "forYou": 0.873,
        "other": 0.009,
-       "personalProfile": 0.042,
-       "search": 0.042,
-       "sound": 0
+       "personalProfile": 0.044,
+       "search": 0.044,
+       "sound": 0,
+       "follow": 0.03
       },
       "audienceTypes": {
-       "nonFollower": 0.97,
-       "returnViewer": 0.76,
        "follower": 0.03,
-       "newViewer": 0.24
+       "newViewer": 0.24,
+       "nonFollower": 0.97,
+       "returnViewer": 0.76
       },
       "audienceCountries": {
-       "RU": 0.235,
+       "RU": 0.236,
        "US": 0.116,
-       "UA": 0.084,
+       "UA": 0.083,
        "BY": 0.063,
        "GB": 0.06,
        "NL": 0.056,
        "DE": 0.051,
        "ES": 0.028,
+       "SE": 0.023,
        "LT": 0.023,
-       "FR": 0.021,
-       "other": 0.263
+       "other": 0.261
       },
       "retentionCurve": {},
       "replays": 0,
@@ -1035,7 +1035,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 6.91,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7709932537992236308?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -1076,19 +1076,19 @@
     "clicks": 0,
     "views": 211,
     "follows": 1,
-    "igReelsAvgWatchTime": 5740,
+    "igReelsAvgWatchTime": 5730,
     "igReelsVideoViewTotalTime": 3249000,
     "reelsSkipRate": 0,
-    "completionRate": 0.4488,
+    "completionRate": 0.448,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
      "search": 0.011,
      "sound": 0,
      "follow": 0.012,
-     "forYou": 0.931,
+     "forYou": 0.93,
      "other": 0.005,
-     "personalProfile": 0.041
+     "personalProfile": 0.042
     },
     "audienceTypes": {
      "newViewer": 0.27,
@@ -1097,17 +1097,17 @@
      "follower": 0.03
     },
     "audienceCountries": {
-     "RU": 0.228,
+     "RU": 0.229,
      "US": 0.102,
      "UA": 0.088,
      "DE": 0.062,
-     "BR": 0.057,
+     "BR": 0.056,
      "BY": 0.053,
-     "GB": 0.041,
      "NL": 0.041,
+     "GB": 0.041,
      "ES": 0.037,
-     "KZ": 0.027,
-     "other": 0.264
+     "KZ": 0.026,
+     "other": 0.265
     },
     "retentionCurve": {},
     "replays": 0,
@@ -1117,7 +1117,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 8.06,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -1136,19 +1136,19 @@
       "clicks": 0,
       "views": 211,
       "follows": 1,
-      "igReelsAvgWatchTime": 5740,
+      "igReelsAvgWatchTime": 5730,
       "igReelsVideoViewTotalTime": 3249000,
       "reelsSkipRate": 0,
-      "completionRate": 0.4488,
+      "completionRate": 0.448,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
        "search": 0.011,
        "sound": 0,
        "follow": 0.012,
-       "forYou": 0.931,
+       "forYou": 0.93,
        "other": 0.005,
-       "personalProfile": 0.041
+       "personalProfile": 0.042
       },
       "audienceTypes": {
        "newViewer": 0.27,
@@ -1157,17 +1157,17 @@
        "follower": 0.03
       },
       "audienceCountries": {
-       "RU": 0.228,
+       "RU": 0.229,
        "US": 0.102,
        "UA": 0.088,
        "DE": 0.062,
-       "BR": 0.057,
+       "BR": 0.056,
        "BY": 0.053,
-       "GB": 0.041,
        "NL": 0.041,
+       "GB": 0.041,
        "ES": 0.037,
-       "KZ": 0.027,
-       "other": 0.264
+       "KZ": 0.026,
+       "other": 0.265
       },
       "retentionCurve": {},
       "replays": 0,
@@ -1177,7 +1177,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 8.06,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7709932395247717652?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -1360,38 +1360,38 @@
     "clicks": 0,
     "views": 459,
     "follows": 0,
-    "igReelsAvgWatchTime": 9610,
+    "igReelsAvgWatchTime": 9590,
     "igReelsVideoViewTotalTime": 8938000,
     "reelsSkipRate": 0,
     "completionRate": 0.5215,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.009,
-     "forYou": 0.975,
+     "forYou": 0.973,
      "other": 0.002,
      "personalProfile": 0.011,
      "search": 0.003,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.011
     },
     "audienceTypes": {
-     "follower": 0.02,
-     "newViewer": 0.43,
      "nonFollower": 0.98,
-     "returnViewer": 0.57
+     "returnViewer": 0.57,
+     "follower": 0.02,
+     "newViewer": 0.43
     },
     "audienceCountries": {
      "RU": 0.202,
      "US": 0.114,
+     "DE": 0.061,
      "BY": 0.06,
-     "DE": 0.059,
      "GB": 0.057,
      "UA": 0.056,
      "NL": 0.053,
      "BR": 0.035,
      "ES": 0.029,
      "LT": 0.027,
-     "other": 0.308
+     "other": 0.306
     },
     "retentionCurve": {},
     "replays": 0,
@@ -1401,7 +1401,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 3.27,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -1420,38 +1420,38 @@
       "clicks": 0,
       "views": 459,
       "follows": 0,
-      "igReelsAvgWatchTime": 9610,
+      "igReelsAvgWatchTime": 9590,
       "igReelsVideoViewTotalTime": 8938000,
       "reelsSkipRate": 0,
       "completionRate": 0.5215,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.009,
-       "forYou": 0.975,
+       "forYou": 0.973,
        "other": 0.002,
        "personalProfile": 0.011,
        "search": 0.003,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.011
       },
       "audienceTypes": {
-       "follower": 0.02,
-       "newViewer": 0.43,
        "nonFollower": 0.98,
-       "returnViewer": 0.57
+       "returnViewer": 0.57,
+       "follower": 0.02,
+       "newViewer": 0.43
       },
       "audienceCountries": {
        "RU": 0.202,
        "US": 0.114,
+       "DE": 0.061,
        "BY": 0.06,
-       "DE": 0.059,
        "GB": 0.057,
        "UA": 0.056,
        "NL": 0.053,
        "BR": 0.035,
        "ES": 0.029,
        "LT": 0.027,
-       "other": 0.308
+       "other": 0.306
       },
       "retentionCurve": {},
       "replays": 0,
@@ -1461,7 +1461,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 3.27,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7709932084080413973?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -1509,18 +1509,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.022,
      "forYou": 0.942,
      "other": 0.007,
      "personalProfile": 0.027,
      "search": 0.002,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.022
     },
     "audienceTypes": {
-     "nonFollower": 0.96,
-     "returnViewer": 0.67,
      "follower": 0.04,
-     "newViewer": 0.33
+     "newViewer": 0.33,
+     "nonFollower": 0.96,
+     "returnViewer": 0.67
     },
     "audienceCountries": {
      "RU": 0.175,
@@ -1543,7 +1543,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.82,
-    "lastUpdated": "2026-12-23T05:27:33Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -1569,18 +1569,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.022,
        "forYou": 0.942,
        "other": 0.007,
        "personalProfile": 0.027,
        "search": 0.002,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.022
       },
       "audienceTypes": {
-       "nonFollower": 0.96,
-       "returnViewer": 0.67,
        "follower": 0.04,
-       "newViewer": 0.33
+       "newViewer": 0.33,
+       "nonFollower": 0.96,
+       "returnViewer": 0.67
       },
       "audienceCountries": {
        "RU": 0.175,
@@ -1603,7 +1603,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.82,
-      "lastUpdated": "2026-12-23T05:27:33Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7709109493669334292?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -1793,18 +1793,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "follow": 0.006,
      "forYou": 0.964,
      "other": 0,
      "personalProfile": 0.03,
      "search": 0,
-     "sound": 0,
-     "follow": 0.006
+     "sound": 0
     },
     "audienceTypes": {
-     "follower": 0.03,
-     "newViewer": 0.4,
      "nonFollower": 0.97,
-     "returnViewer": 0.6
+     "returnViewer": 0.6,
+     "follower": 0.03,
+     "newViewer": 0.4
     },
     "audienceCountries": {
      "UA": 0.375,
@@ -1812,11 +1812,11 @@
      "DE": 0.072,
      "RU": 0.066,
      "GB": 0.048,
-     "NL": 0.03,
-     "SK": 0.03,
      "PL": 0.03,
-     "ES": 0.024,
+     "SK": 0.03,
+     "NL": 0.03,
      "NO": 0.024,
+     "ES": 0.024,
      "other": 0.205
     },
     "retentionCurve": {},
@@ -1827,7 +1827,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 0.87,
-    "lastUpdated": "2026-12-21T11:12:57Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -1853,18 +1853,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "follow": 0.006,
        "forYou": 0.964,
        "other": 0,
        "personalProfile": 0.03,
        "search": 0,
-       "sound": 0,
-       "follow": 0.006
+       "sound": 0
       },
       "audienceTypes": {
-       "follower": 0.03,
-       "newViewer": 0.4,
        "nonFollower": 0.97,
-       "returnViewer": 0.6
+       "returnViewer": 0.6,
+       "follower": 0.03,
+       "newViewer": 0.4
       },
       "audienceCountries": {
        "UA": 0.375,
@@ -1872,11 +1872,11 @@
        "DE": 0.072,
        "RU": 0.066,
        "GB": 0.048,
-       "NL": 0.03,
-       "SK": 0.03,
        "PL": 0.03,
-       "ES": 0.024,
+       "SK": 0.03,
+       "NL": 0.03,
        "NO": 0.024,
+       "ES": 0.024,
        "other": 0.205
       },
       "retentionCurve": {},
@@ -1887,7 +1887,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 0.87,
-      "lastUpdated": "2026-12-21T11:12:57Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708936619767647509?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -1935,18 +1935,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.012,
-     "forYou": 0.954,
      "other": 0,
      "personalProfile": 0.034,
      "search": 0,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.012,
+     "forYou": 0.954
     },
     "audienceTypes": {
+     "follower": 0.03,
      "newViewer": 0.38,
      "nonFollower": 0.97,
-     "returnViewer": 0.62,
-     "follower": 0.03
+     "returnViewer": 0.62
     },
     "audienceCountries": {
      "RU": 0.235,
@@ -1969,7 +1969,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.21,
-    "lastUpdated": "2026-12-22T11:58:48Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -1995,18 +1995,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.012,
-       "forYou": 0.954,
        "other": 0,
        "personalProfile": 0.034,
        "search": 0,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.012,
+       "forYou": 0.954
       },
       "audienceTypes": {
+       "follower": 0.03,
        "newViewer": 0.38,
        "nonFollower": 0.97,
-       "returnViewer": 0.62,
-       "follower": 0.03
+       "returnViewer": 0.62
       },
       "audienceCountries": {
        "RU": 0.235,
@@ -2029,7 +2029,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.21,
-      "lastUpdated": "2026-12-22T11:58:48Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708936458987638036?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2077,18 +2077,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "other": 0.002,
-     "personalProfile": 0.023,
-     "search": 0.002,
      "sound": 0,
      "follow": 0.006,
-     "forYou": 0.967
+     "forYou": 0.967,
+     "other": 0.002,
+     "personalProfile": 0.023,
+     "search": 0.002
     },
     "audienceTypes": {
-     "newViewer": 0.4,
-     "nonFollower": 0.99,
      "returnViewer": 0.6,
-     "follower": 0.01
+     "follower": 0.01,
+     "newViewer": 0.4,
+     "nonFollower": 0.99
     },
     "audienceCountries": {
      "RU": 0.237,
@@ -2097,8 +2097,8 @@
      "PL": 0.059,
      "UA": 0.042,
      "GB": 0.042,
-     "BG": 0.029,
      "BR": 0.029,
+     "BG": 0.029,
      "NL": 0.029,
      "BY": 0.027,
      "other": 0.319
@@ -2111,7 +2111,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.81,
-    "lastUpdated": "2026-12-23T05:27:33Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -2137,18 +2137,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "other": 0.002,
-       "personalProfile": 0.023,
-       "search": 0.002,
        "sound": 0,
        "follow": 0.006,
-       "forYou": 0.967
+       "forYou": 0.967,
+       "other": 0.002,
+       "personalProfile": 0.023,
+       "search": 0.002
       },
       "audienceTypes": {
-       "newViewer": 0.4,
-       "nonFollower": 0.99,
        "returnViewer": 0.6,
-       "follower": 0.01
+       "follower": 0.01,
+       "newViewer": 0.4,
+       "nonFollower": 0.99
       },
       "audienceCountries": {
        "RU": 0.237,
@@ -2157,8 +2157,8 @@
        "PL": 0.059,
        "UA": 0.042,
        "GB": 0.042,
-       "BG": 0.029,
        "BR": 0.029,
+       "BG": 0.029,
        "NL": 0.029,
        "BY": 0.027,
        "other": 0.319
@@ -2171,7 +2171,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.81,
-      "lastUpdated": "2026-12-23T05:27:33Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708936292670737684?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2354,19 +2354,19 @@
     "clicks": 0,
     "views": 457,
     "follows": 1,
-    "igReelsAvgWatchTime": 10920,
+    "igReelsAvgWatchTime": 10900,
     "igReelsVideoViewTotalTime": 6453000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5736,
+    "completionRate": 0.5726,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "search": 0.003,
      "sound": 0,
-     "follow": 0.008,
-     "forYou": 0.968,
+     "follow": 0.01,
+     "forYou": 0.966,
      "other": 0.002,
-     "personalProfile": 0.019,
-     "search": 0.003
+     "personalProfile": 0.019
     },
     "audienceTypes": {
      "returnViewer": 0.61,
@@ -2375,17 +2375,17 @@
      "nonFollower": 0.97
     },
     "audienceCountries": {
-     "RU": 0.168,
+     "RU": 0.167,
      "US": 0.142,
-     "UA": 0.085,
-     "DE": 0.068,
+     "UA": 0.084,
+     "DE": 0.069,
      "GB": 0.054,
      "BY": 0.047,
      "NL": 0.046,
      "PL": 0.032,
      "LV": 0.025,
      "LT": 0.022,
-     "other": 0.311
+     "other": 0.312
     },
     "retentionCurve": {},
     "replays": 0,
@@ -2395,7 +2395,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.63,
-    "lastUpdated": "2026-12-23T05:27:33Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -2414,19 +2414,19 @@
       "clicks": 0,
       "views": 457,
       "follows": 1,
-      "igReelsAvgWatchTime": 10920,
+      "igReelsAvgWatchTime": 10900,
       "igReelsVideoViewTotalTime": 6453000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5736,
+      "completionRate": 0.5726,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "search": 0.003,
        "sound": 0,
-       "follow": 0.008,
-       "forYou": 0.968,
+       "follow": 0.01,
+       "forYou": 0.966,
        "other": 0.002,
-       "personalProfile": 0.019,
-       "search": 0.003
+       "personalProfile": 0.019
       },
       "audienceTypes": {
        "returnViewer": 0.61,
@@ -2435,17 +2435,17 @@
        "nonFollower": 0.97
       },
       "audienceCountries": {
-       "RU": 0.168,
+       "RU": 0.167,
        "US": 0.142,
-       "UA": 0.085,
-       "DE": 0.068,
+       "UA": 0.084,
+       "DE": 0.069,
        "GB": 0.054,
        "BY": 0.047,
        "NL": 0.046,
        "PL": 0.032,
        "LV": 0.025,
        "LT": 0.022,
-       "other": 0.311
+       "other": 0.312
       },
       "retentionCurve": {},
       "replays": 0,
@@ -2455,7 +2455,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.63,
-      "lastUpdated": "2026-12-23T05:27:33Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708935942849056001?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2645,18 +2645,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "personalProfile": 0.018,
-     "search": 0.004,
-     "sound": 0,
      "follow": 0.009,
      "forYou": 0.967,
-     "other": 0.002
+     "other": 0.002,
+     "personalProfile": 0.018,
+     "search": 0.004,
+     "sound": 0
     },
     "audienceTypes": {
-     "newViewer": 0.35,
-     "nonFollower": 0.98,
      "returnViewer": 0.65,
-     "follower": 0.02
+     "follower": 0.02,
+     "newViewer": 0.35,
+     "nonFollower": 0.98
     },
     "audienceCountries": {
      "RU": 0.249,
@@ -2679,7 +2679,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.12,
-    "lastUpdated": "2026-12-23T16:53:28Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -2705,18 +2705,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "personalProfile": 0.018,
-       "search": 0.004,
-       "sound": 0,
        "follow": 0.009,
        "forYou": 0.967,
-       "other": 0.002
+       "other": 0.002,
+       "personalProfile": 0.018,
+       "search": 0.004,
+       "sound": 0
       },
       "audienceTypes": {
-       "newViewer": 0.35,
-       "nonFollower": 0.98,
        "returnViewer": 0.65,
-       "follower": 0.02
+       "follower": 0.02,
+       "newViewer": 0.35,
+       "nonFollower": 0.98
       },
       "audienceCountries": {
        "RU": 0.249,
@@ -2739,7 +2739,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.12,
-      "lastUpdated": "2026-12-23T16:53:28Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708935622014061844?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2778,7 +2778,7 @@
     "shares": 0,
     "saves": 0,
     "clicks": 0,
-    "views": 501,
+    "views": 502,
     "follows": 0,
     "igReelsAvgWatchTime": 11450,
     "igReelsVideoViewTotalTime": 7502000,
@@ -2787,18 +2787,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "search": 0.002,
      "sound": 0,
      "follow": 0.015,
      "forYou": 0.963,
      "other": 0.006,
-     "personalProfile": 0.014,
-     "search": 0.002
+     "personalProfile": 0.014
     },
     "audienceTypes": {
+     "newViewer": 0.47,
      "nonFollower": 0.98,
      "returnViewer": 0.53,
-     "follower": 0.02,
-     "newViewer": 0.47
+     "follower": 0.02
     },
     "audienceCountries": {
      "RU": 0.241,
@@ -2821,7 +2821,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.8,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -2838,7 +2838,7 @@
       "shares": 0,
       "saves": 0,
       "clicks": 0,
-      "views": 501,
+      "views": 502,
       "follows": 0,
       "igReelsAvgWatchTime": 11450,
       "igReelsVideoViewTotalTime": 7502000,
@@ -2847,18 +2847,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "search": 0.002,
        "sound": 0,
        "follow": 0.015,
        "forYou": 0.963,
        "other": 0.006,
-       "personalProfile": 0.014,
-       "search": 0.002
+       "personalProfile": 0.014
       },
       "audienceTypes": {
+       "newViewer": 0.47,
        "nonFollower": 0.98,
        "returnViewer": 0.53,
-       "follower": 0.02,
-       "newViewer": 0.47
+       "follower": 0.02
       },
       "audienceCountries": {
        "RU": 0.241,
@@ -2881,7 +2881,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.8,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708935463318408469?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2929,12 +2929,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "personalProfile": 0.017,
      "search": 0,
      "sound": 0,
      "follow": 0.019,
      "forYou": 0.958,
-     "other": 0.006,
-     "personalProfile": 0.017
+     "other": 0.006
     },
     "audienceTypes": {
      "follower": 0.03,
@@ -2963,7 +2963,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 0.28,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -2989,12 +2989,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "personalProfile": 0.017,
        "search": 0,
        "sound": 0,
        "follow": 0.019,
        "forYou": 0.958,
-       "other": 0.006,
-       "personalProfile": 0.017
+       "other": 0.006
       },
       "audienceTypes": {
        "follower": 0.03,
@@ -3023,7 +3023,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 0.28,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708935263917165844?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3071,18 +3071,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "other": 0.008,
      "personalProfile": 0.012,
      "search": 0,
      "sound": 0,
      "follow": 0.007,
-     "forYou": 0.973
+     "forYou": 0.973,
+     "other": 0.008
     },
     "audienceTypes": {
-     "returnViewer": 0.55,
-     "follower": 0.02,
      "newViewer": 0.45,
-     "nonFollower": 0.98
+     "nonFollower": 0.98,
+     "returnViewer": 0.55,
+     "follower": 0.02
     },
     "audienceCountries": {
      "RU": 0.261,
@@ -3105,7 +3105,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.15,
-    "lastUpdated": "2026-12-22T02:31:21Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -3131,18 +3131,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "other": 0.008,
        "personalProfile": 0.012,
        "search": 0,
        "sound": 0,
        "follow": 0.007,
-       "forYou": 0.973
+       "forYou": 0.973,
+       "other": 0.008
       },
       "audienceTypes": {
-       "returnViewer": 0.55,
-       "follower": 0.02,
        "newViewer": 0.45,
-       "nonFollower": 0.98
+       "nonFollower": 0.98,
+       "returnViewer": 0.55,
+       "follower": 0.02
       },
       "audienceCountries": {
        "RU": 0.261,
@@ -3165,7 +3165,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.15,
-      "lastUpdated": "2026-12-22T02:31:21Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708932198086266164?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3198,38 +3198,38 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 32350,
-    "likes": 3823,
+    "reach": 32816,
+    "likes": 3876,
     "comments": 19,
-    "shares": 947,
-    "saves": 408,
+    "shares": 966,
+    "saves": 414,
     "clicks": 0,
-    "views": 32934,
+    "views": 33209,
     "follows": 25,
     "igReelsAvgWatchTime": 11050,
-    "igReelsVideoViewTotalTime": 521355000,
+    "igReelsVideoViewTotalTime": 529194000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5997,
+    "completionRate": 0.599,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "personalProfile": 0.018,
      "search": 0.002,
      "sound": 0,
      "follow": 0,
      "forYou": 0.957,
-     "other": 0.023,
-     "personalProfile": 0.018
+     "other": 0.023
     },
     "audienceTypes": {
-     "follower": 0,
      "newViewer": 0.59,
      "nonFollower": 1,
-     "returnViewer": 0.41
+     "returnViewer": 0.41,
+     "follower": 0
     },
     "audienceCountries": {
      "RU": 0.186,
-     "UA": 0.118,
-     "US": 0.116,
+     "UA": 0.119,
+     "US": 0.117,
      "BY": 0.079,
      "GB": 0.057,
      "DE": 0.054,
@@ -3237,7 +3237,7 @@
      "NL": 0.038,
      "KZ": 0.029,
      "LT": 0.025,
-     "other": 0.259
+     "other": 0.257
     },
     "retentionCurve": {},
     "replays": 0,
@@ -3246,8 +3246,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 16.06,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "engagementRate": 16.07,
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -3258,38 +3258,38 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 32350,
-      "likes": 3823,
+      "reach": 32816,
+      "likes": 3876,
       "comments": 19,
-      "shares": 947,
-      "saves": 408,
+      "shares": 966,
+      "saves": 414,
       "clicks": 0,
-      "views": 32934,
+      "views": 33209,
       "follows": 25,
       "igReelsAvgWatchTime": 11050,
-      "igReelsVideoViewTotalTime": 521355000,
+      "igReelsVideoViewTotalTime": 529194000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5997,
+      "completionRate": 0.599,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "personalProfile": 0.018,
        "search": 0.002,
        "sound": 0,
        "follow": 0,
        "forYou": 0.957,
-       "other": 0.023,
-       "personalProfile": 0.018
+       "other": 0.023
       },
       "audienceTypes": {
-       "follower": 0,
        "newViewer": 0.59,
        "nonFollower": 1,
-       "returnViewer": 0.41
+       "returnViewer": 0.41,
+       "follower": 0
       },
       "audienceCountries": {
        "RU": 0.186,
-       "UA": 0.118,
-       "US": 0.116,
+       "UA": 0.119,
+       "US": 0.117,
        "BY": 0.079,
        "GB": 0.057,
        "DE": 0.054,
@@ -3297,7 +3297,7 @@
        "NL": 0.038,
        "KZ": 0.029,
        "LT": 0.025,
-       "other": 0.259
+       "other": 0.257
       },
       "retentionCurve": {},
       "replays": 0,
@@ -3306,8 +3306,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 16.06,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "engagementRate": 16.07,
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708375571180326196?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3355,18 +3355,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "other": 0.005,
-     "personalProfile": 0.033,
-     "search": 0,
      "sound": 0,
      "follow": 0.009,
-     "forYou": 0.953
+     "forYou": 0.953,
+     "other": 0.005,
+     "personalProfile": 0.033,
+     "search": 0
     },
     "audienceTypes": {
-     "nonFollower": 0.98,
-     "returnViewer": 0.72,
      "follower": 0.02,
-     "newViewer": 0.28
+     "newViewer": 0.28,
+     "nonFollower": 0.98,
+     "returnViewer": 0.72
     },
     "audienceCountries": {
      "RU": 0.226,
@@ -3389,7 +3389,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 5.12,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -3415,18 +3415,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "other": 0.005,
-       "personalProfile": 0.033,
-       "search": 0,
        "sound": 0,
        "follow": 0.009,
-       "forYou": 0.953
+       "forYou": 0.953,
+       "other": 0.005,
+       "personalProfile": 0.033,
+       "search": 0
       },
       "audienceTypes": {
-       "nonFollower": 0.98,
-       "returnViewer": 0.72,
        "follower": 0.02,
-       "newViewer": 0.28
+       "newViewer": 0.28,
+       "nonFollower": 0.98,
+       "returnViewer": 0.72
       },
       "audienceCountries": {
        "RU": 0.226,
@@ -3449,7 +3449,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 5.12,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708375304930086165?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3497,12 +3497,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.001,
-     "forYou": 0.994,
-     "other": 0.001,
      "personalProfile": 0.004,
      "search": 0,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.001,
+     "forYou": 0.994,
+     "other": 0.001
     },
     "audienceTypes": {
      "nonFollower": 1,
@@ -3517,8 +3517,8 @@
      "BY": 0.084,
      "GB": 0.057,
      "DE": 0.046,
-     "NL": 0.035,
      "BR": 0.035,
+     "NL": 0.035,
      "IR": 0.025,
      "LT": 0.023,
      "other": 0.236
@@ -3531,7 +3531,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 3.85,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -3557,12 +3557,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.001,
-       "forYou": 0.994,
-       "other": 0.001,
        "personalProfile": 0.004,
        "search": 0,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.001,
+       "forYou": 0.994,
+       "other": 0.001
       },
       "audienceTypes": {
        "nonFollower": 1,
@@ -3577,8 +3577,8 @@
        "BY": 0.084,
        "GB": 0.057,
        "DE": 0.046,
-       "NL": 0.035,
        "BR": 0.035,
+       "NL": 0.035,
        "IR": 0.025,
        "LT": 0.023,
        "other": 0.236
@@ -3591,7 +3591,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 3.85,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708375034275859733?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3639,18 +3639,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.003,
-     "forYou": 0.988,
      "other": 0.001,
      "personalProfile": 0.007,
      "search": 0.001,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.003,
+     "forYou": 0.988
     },
     "audienceTypes": {
-     "nonFollower": 0.99,
-     "returnViewer": 0.45,
      "follower": 0.01,
-     "newViewer": 0.55
+     "newViewer": 0.55,
+     "nonFollower": 0.99,
+     "returnViewer": 0.45
     },
     "audienceCountries": {
      "RU": 0.235,
@@ -3673,7 +3673,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.25,
-    "lastUpdated": "2026-12-22T21:27:04Z"
+    "lastUpdated": "2026-12-25T00:36:06Z"
    },
    "platforms": [
     {
@@ -3699,18 +3699,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.003,
-       "forYou": 0.988,
        "other": 0.001,
        "personalProfile": 0.007,
        "search": 0.001,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.003,
+       "forYou": 0.988
       },
       "audienceTypes": {
-       "nonFollower": 0.99,
-       "returnViewer": 0.45,
        "follower": 0.01,
-       "newViewer": 0.55
+       "newViewer": 0.55,
+       "nonFollower": 0.99,
+       "returnViewer": 0.45
       },
       "audienceCountries": {
        "RU": 0.235,
@@ -3733,7 +3733,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.25,
-      "lastUpdated": "2026-12-22T21:27:04Z"
+      "lastUpdated": "2026-12-25T00:36:06Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708374621048868148?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3781,18 +3781,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "other": 0.001,
-     "personalProfile": 0.005,
-     "search": 0.002,
      "sound": 0,
      "follow": 0.002,
-     "forYou": 0.99
+     "forYou": 0.99,
+     "other": 0.001,
+     "personalProfile": 0.005,
+     "search": 0.002
     },
     "audienceTypes": {
-     "newViewer": 0.62,
      "nonFollower": 0.99,
      "returnViewer": 0.38,
-     "follower": 0.01
+     "follower": 0.01,
+     "newViewer": 0.62
     },
     "audienceCountries": {
      "RU": 0.315,
@@ -3800,8 +3800,8 @@
      "UA": 0.058,
      "GB": 0.057,
      "BY": 0.056,
-     "NL": 0.043,
      "DE": 0.043,
+     "NL": 0.043,
      "BR": 0.037,
      "IR": 0.026,
      "ES": 0.022,
@@ -3815,7 +3815,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.51,
-    "lastUpdated": "2026-12-22T11:58:48Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -3841,18 +3841,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "other": 0.001,
-       "personalProfile": 0.005,
-       "search": 0.002,
        "sound": 0,
        "follow": 0.002,
-       "forYou": 0.99
+       "forYou": 0.99,
+       "other": 0.001,
+       "personalProfile": 0.005,
+       "search": 0.002
       },
       "audienceTypes": {
-       "newViewer": 0.62,
        "nonFollower": 0.99,
        "returnViewer": 0.38,
-       "follower": 0.01
+       "follower": 0.01,
+       "newViewer": 0.62
       },
       "audienceCountries": {
        "RU": 0.315,
@@ -3860,8 +3860,8 @@
        "UA": 0.058,
        "GB": 0.057,
        "BY": 0.056,
-       "NL": 0.043,
        "DE": 0.043,
+       "NL": 0.043,
        "BR": 0.037,
        "IR": 0.026,
        "ES": 0.022,
@@ -3875,7 +3875,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.51,
-      "lastUpdated": "2026-12-22T11:58:48Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7708374096949579014?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4207,18 +4207,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "other": 0,
+     "personalProfile": 0.073,
      "search": 0,
      "sound": 0,
      "follow": 0.016,
-     "forYou": 0.911,
-     "other": 0,
-     "personalProfile": 0.073
+     "forYou": 0.911
     },
     "audienceTypes": {
-     "nonFollower": 0.96,
-     "returnViewer": 0.33,
      "follower": 0.04,
-     "newViewer": 0.67
+     "newViewer": 0.67,
+     "nonFollower": 0.96,
+     "returnViewer": 0.33
     },
     "audienceCountries": {},
     "retentionCurve": {},
@@ -4229,7 +4229,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.21,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -4255,18 +4255,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "other": 0,
+       "personalProfile": 0.073,
        "search": 0,
        "sound": 0,
        "follow": 0.016,
-       "forYou": 0.911,
-       "other": 0,
-       "personalProfile": 0.073
+       "forYou": 0.911
       },
       "audienceTypes": {
-       "nonFollower": 0.96,
-       "returnViewer": 0.33,
        "follower": 0.04,
-       "newViewer": 0.67
+       "newViewer": 0.67,
+       "nonFollower": 0.96,
+       "returnViewer": 0.33
       },
       "audienceCountries": {},
       "retentionCurve": {},
@@ -4277,7 +4277,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.21,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707724889410522389?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4325,12 +4325,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "forYou": 0.966,
      "other": 0,
      "personalProfile": 0.017,
      "search": 0.011,
      "sound": 0,
-     "follow": 0.006,
-     "forYou": 0.966
+     "follow": 0.006
     },
     "audienceTypes": {
      "follower": 0.02,
@@ -4344,8 +4344,8 @@
      "GB": 0.063,
      "BY": 0.048,
      "DE": 0.041,
-     "UA": 0.031,
      "NL": 0.031,
+     "UA": 0.031,
      "BR": 0.03,
      "IR": 0.026,
      "PL": 0.019,
@@ -4359,7 +4359,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.57,
-    "lastUpdated": "2026-12-23T05:27:33Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -4385,12 +4385,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "forYou": 0.966,
        "other": 0,
        "personalProfile": 0.017,
        "search": 0.011,
        "sound": 0,
-       "follow": 0.006,
-       "forYou": 0.966
+       "follow": 0.006
       },
       "audienceTypes": {
        "follower": 0.02,
@@ -4404,8 +4404,8 @@
        "GB": 0.063,
        "BY": 0.048,
        "DE": 0.041,
-       "UA": 0.031,
        "NL": 0.031,
+       "UA": 0.031,
        "BR": 0.03,
        "IR": 0.026,
        "PL": 0.019,
@@ -4419,7 +4419,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.57,
-      "lastUpdated": "2026-12-23T05:27:33Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707724386962312469?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4467,18 +4467,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
-     "follow": 0.054,
-     "forYou": 0.898,
      "other": 0,
      "personalProfile": 0.048,
-     "search": 0
+     "search": 0,
+     "sound": 0,
+     "follow": 0.054,
+     "forYou": 0.898
     },
     "audienceTypes": {
-     "nonFollower": 0.94,
-     "returnViewer": 0.57,
      "follower": 0.06,
-     "newViewer": 0.43
+     "newViewer": 0.43,
+     "nonFollower": 0.94,
+     "returnViewer": 0.57
     },
     "audienceCountries": {
      "RU": 0.396,
@@ -4487,10 +4487,10 @@
      "DE": 0.061,
      "NL": 0.054,
      "BY": 0.041,
+     "PL": 0.027,
+     "RO": 0.027,
      "BR": 0.027,
      "GB": 0.027,
-     "RO": 0.027,
-     "PL": 0.027,
      "other": 0.204
     },
     "retentionCurve": {},
@@ -4501,7 +4501,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.72,
-    "lastUpdated": "2026-12-23T05:27:33Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -4527,18 +4527,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
-       "follow": 0.054,
-       "forYou": 0.898,
        "other": 0,
        "personalProfile": 0.048,
-       "search": 0
+       "search": 0,
+       "sound": 0,
+       "follow": 0.054,
+       "forYou": 0.898
       },
       "audienceTypes": {
-       "nonFollower": 0.94,
-       "returnViewer": 0.57,
        "follower": 0.06,
-       "newViewer": 0.43
+       "newViewer": 0.43,
+       "nonFollower": 0.94,
+       "returnViewer": 0.57
       },
       "audienceCountries": {
        "RU": 0.396,
@@ -4547,10 +4547,10 @@
        "DE": 0.061,
        "NL": 0.054,
        "BY": 0.041,
+       "PL": 0.027,
+       "RO": 0.027,
        "BR": 0.027,
        "GB": 0.027,
-       "RO": 0.027,
-       "PL": 0.027,
        "other": 0.204
       },
       "retentionCurve": {},
@@ -4561,7 +4561,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.72,
-      "lastUpdated": "2026-12-23T05:27:33Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707723344849833237?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4609,18 +4609,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "follow": 0.038,
+     "forYou": 0.773,
      "other": 0,
      "personalProfile": 0.189,
      "search": 0,
-     "sound": 0,
-     "follow": 0.038,
-     "forYou": 0.773
+     "sound": 0
     },
     "audienceTypes": {
-     "nonFollower": 0.79,
      "returnViewer": 0.69,
      "follower": 0.21,
-     "newViewer": 0.31
+     "newViewer": 0.31,
+     "nonFollower": 0.79
     },
     "audienceCountries": {},
     "retentionCurve": {},
@@ -4631,7 +4631,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 10.81,
-    "lastUpdated": "2026-12-22T02:31:21Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -4657,18 +4657,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "follow": 0.038,
+       "forYou": 0.773,
        "other": 0,
        "personalProfile": 0.189,
        "search": 0,
-       "sound": 0,
-       "follow": 0.038,
-       "forYou": 0.773
+       "sound": 0
       },
       "audienceTypes": {
-       "nonFollower": 0.79,
        "returnViewer": 0.69,
        "follower": 0.21,
-       "newViewer": 0.31
+       "newViewer": 0.31,
+       "nonFollower": 0.79
       },
       "audienceCountries": {},
       "retentionCurve": {},
@@ -4679,7 +4679,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 10.81,
-      "lastUpdated": "2026-12-22T02:31:21Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707709483492871430?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4727,12 +4727,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "other": 0,
-     "personalProfile": 0.148,
-     "search": 0,
      "sound": 0,
      "follow": 0.034,
-     "forYou": 0.818
+     "forYou": 0.818,
+     "other": 0,
+     "personalProfile": 0.148,
+     "search": 0
     },
     "audienceTypes": {
      "follower": 0.15,
@@ -4749,7 +4749,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.55,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -4775,12 +4775,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "other": 0,
-       "personalProfile": 0.148,
-       "search": 0,
        "sound": 0,
        "follow": 0.034,
-       "forYou": 0.818
+       "forYou": 0.818,
+       "other": 0,
+       "personalProfile": 0.148,
+       "search": 0
       },
       "audienceTypes": {
        "follower": 0.15,
@@ -4797,7 +4797,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.55,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707683125991591188?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4845,18 +4845,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.027,
-     "forYou": 0.884,
-     "other": 0,
      "personalProfile": 0.089,
      "search": 0,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.027,
+     "forYou": 0.884,
+     "other": 0
     },
     "audienceTypes": {
-     "returnViewer": 0.42,
      "follower": 0.1,
      "newViewer": 0.58,
-     "nonFollower": 0.9
+     "nonFollower": 0.9,
+     "returnViewer": 0.42
     },
     "audienceCountries": {},
     "retentionCurve": {},
@@ -4867,7 +4867,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 0,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -4893,18 +4893,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.027,
-       "forYou": 0.884,
-       "other": 0,
        "personalProfile": 0.089,
        "search": 0,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.027,
+       "forYou": 0.884,
+       "other": 0
       },
       "audienceTypes": {
-       "returnViewer": 0.42,
        "follower": 0.1,
        "newViewer": 0.58,
-       "nonFollower": 0.9
+       "nonFollower": 0.9,
+       "returnViewer": 0.42
       },
       "audienceCountries": {},
       "retentionCurve": {},
@@ -4915,7 +4915,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 0,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707682861268192532?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -4963,18 +4963,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "follow": 0.051,
      "forYou": 0.797,
      "other": 0,
      "personalProfile": 0.114,
      "search": 0.038,
-     "sound": 0,
-     "follow": 0.051
+     "sound": 0
     },
     "audienceTypes": {
-     "nonFollower": 0.86,
-     "returnViewer": 0.6,
      "follower": 0.14,
-     "newViewer": 0.4
+     "newViewer": 0.4,
+     "nonFollower": 0.86,
+     "returnViewer": 0.6
     },
     "audienceCountries": {},
     "retentionCurve": {},
@@ -4985,7 +4985,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.79,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -5011,18 +5011,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "follow": 0.051,
        "forYou": 0.797,
        "other": 0,
        "personalProfile": 0.114,
        "search": 0.038,
-       "sound": 0,
-       "follow": 0.051
+       "sound": 0
       },
       "audienceTypes": {
-       "nonFollower": 0.86,
-       "returnViewer": 0.6,
        "follower": 0.14,
-       "newViewer": 0.4
+       "newViewer": 0.4,
+       "nonFollower": 0.86,
+       "returnViewer": 0.6
       },
       "audienceCountries": {},
       "retentionCurve": {},
@@ -5033,7 +5033,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.79,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707682300896496902?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5081,18 +5081,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
-     "follow": 0.017,
      "forYou": 0.961,
      "other": 0,
      "personalProfile": 0.022,
-     "search": 0
+     "search": 0,
+     "sound": 0,
+     "follow": 0.017
     },
     "audienceTypes": {
+     "returnViewer": 0.3,
      "follower": 0.04,
      "newViewer": 0.7,
-     "nonFollower": 0.96,
-     "returnViewer": 0.3
+     "nonFollower": 0.96
     },
     "audienceCountries": {
      "RU": 0.224,
@@ -5115,7 +5115,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 3.13,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -5141,18 +5141,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
-       "follow": 0.017,
        "forYou": 0.961,
        "other": 0,
        "personalProfile": 0.022,
-       "search": 0
+       "search": 0,
+       "sound": 0,
+       "follow": 0.017
       },
       "audienceTypes": {
+       "returnViewer": 0.3,
        "follower": 0.04,
        "newViewer": 0.7,
-       "nonFollower": 0.96,
-       "returnViewer": 0.3
+       "nonFollower": 0.96
       },
       "audienceCountries": {
        "RU": 0.224,
@@ -5175,7 +5175,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 3.13,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707681762851376436?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5223,18 +5223,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "sound": 0,
      "follow": 0.009,
      "forYou": 0.971,
      "other": 0.003,
      "personalProfile": 0.014,
-     "search": 0.003,
-     "sound": 0
+     "search": 0.003
     },
     "audienceTypes": {
-     "nonFollower": 0.98,
      "returnViewer": 0.25,
      "follower": 0.02,
-     "newViewer": 0.75
+     "newViewer": 0.75,
+     "nonFollower": 0.98
     },
     "audienceCountries": {
      "RU": 0.194,
@@ -5257,7 +5257,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.54,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -5283,18 +5283,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "sound": 0,
        "follow": 0.009,
        "forYou": 0.971,
        "other": 0.003,
        "personalProfile": 0.014,
-       "search": 0.003,
-       "sound": 0
+       "search": 0.003
       },
       "audienceTypes": {
-       "nonFollower": 0.98,
        "returnViewer": 0.25,
        "follower": 0.02,
-       "newViewer": 0.75
+       "newViewer": 0.75,
+       "nonFollower": 0.98
       },
       "audienceCountries": {
        "RU": 0.194,
@@ -5317,7 +5317,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.54,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707563763460787477?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5365,18 +5365,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "follow": 0.009,
      "forYou": 0.896,
      "other": 0.009,
      "personalProfile": 0.055,
      "search": 0.031,
-     "sound": 0,
-     "follow": 0.009
+     "sound": 0
     },
     "audienceTypes": {
-     "follower": 0.04,
      "newViewer": 0.53,
      "nonFollower": 0.96,
-     "returnViewer": 0.47
+     "returnViewer": 0.47,
+     "follower": 0.04
     },
     "audienceCountries": {
      "RU": 0.229,
@@ -5399,7 +5399,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.76,
-    "lastUpdated": "2026-12-21T18:40:58Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -5425,18 +5425,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "follow": 0.009,
        "forYou": 0.896,
        "other": 0.009,
        "personalProfile": 0.055,
        "search": 0.031,
-       "sound": 0,
-       "follow": 0.009
+       "sound": 0
       },
       "audienceTypes": {
-       "follower": 0.04,
        "newViewer": 0.53,
        "nonFollower": 0.96,
-       "returnViewer": 0.47
+       "returnViewer": 0.47,
+       "follower": 0.04
       },
       "audienceCountries": {
        "RU": 0.229,
@@ -5459,7 +5459,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.76,
-      "lastUpdated": "2026-12-21T18:40:58Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707564203015441670?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5507,18 +5507,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
      "follow": 0.017,
      "forYou": 0.95,
      "other": 0.004,
      "personalProfile": 0.027,
-     "search": 0.002
+     "search": 0.002,
+     "sound": 0
     },
     "audienceTypes": {
-     "newViewer": 0.56,
      "nonFollower": 0.96,
      "returnViewer": 0.44,
-     "follower": 0.04
+     "follower": 0.04,
+     "newViewer": 0.56
     },
     "audienceCountries": {
      "RU": 0.207,
@@ -5541,7 +5541,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.41,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -5567,18 +5567,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
        "follow": 0.017,
        "forYou": 0.95,
        "other": 0.004,
        "personalProfile": 0.027,
-       "search": 0.002
+       "search": 0.002,
+       "sound": 0
       },
       "audienceTypes": {
-       "newViewer": 0.56,
        "nonFollower": 0.96,
        "returnViewer": 0.44,
-       "follower": 0.04
+       "follower": 0.04,
+       "newViewer": 0.56
       },
       "audienceCountries": {
        "RU": 0.207,
@@ -5601,7 +5601,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.41,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707563230066904340?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5642,38 +5642,38 @@
     "clicks": 0,
     "views": 411,
     "follows": 0,
-    "igReelsAvgWatchTime": 9650,
+    "igReelsAvgWatchTime": 9630,
     "igReelsVideoViewTotalTime": 4951000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5556,
+    "completionRate": 0.5564,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
-     "follow": 0.023,
      "forYou": 0.944,
      "other": 0,
      "personalProfile": 0.029,
-     "search": 0.004
+     "search": 0.004,
+     "sound": 0,
+     "follow": 0.023
     },
     "audienceTypes": {
-     "follower": 0.02,
      "newViewer": 0.55,
      "nonFollower": 0.98,
-     "returnViewer": 0.45
+     "returnViewer": 0.45,
+     "follower": 0.02
     },
     "audienceCountries": {
-     "RU": 0.211,
-     "UA": 0.109,
+     "RU": 0.21,
+     "UA": 0.111,
      "US": 0.097,
      "DE": 0.058,
-     "NL": 0.051,
      "GB": 0.051,
+     "NL": 0.051,
      "PL": 0.033,
-     "ES": 0.031,
      "BY": 0.031,
+     "ES": 0.031,
      "IR": 0.023,
-     "other": 0.305
+     "other": 0.304
     },
     "retentionCurve": {},
     "replays": 0,
@@ -5683,7 +5683,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.95,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -5702,38 +5702,38 @@
       "clicks": 0,
       "views": 411,
       "follows": 0,
-      "igReelsAvgWatchTime": 9650,
+      "igReelsAvgWatchTime": 9630,
       "igReelsVideoViewTotalTime": 4951000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5556,
+      "completionRate": 0.5564,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
-       "follow": 0.023,
        "forYou": 0.944,
        "other": 0,
        "personalProfile": 0.029,
-       "search": 0.004
+       "search": 0.004,
+       "sound": 0,
+       "follow": 0.023
       },
       "audienceTypes": {
-       "follower": 0.02,
        "newViewer": 0.55,
        "nonFollower": 0.98,
-       "returnViewer": 0.45
+       "returnViewer": 0.45,
+       "follower": 0.02
       },
       "audienceCountries": {
-       "RU": 0.211,
-       "UA": 0.109,
+       "RU": 0.21,
+       "UA": 0.111,
        "US": 0.097,
        "DE": 0.058,
-       "NL": 0.051,
        "GB": 0.051,
+       "NL": 0.051,
        "PL": 0.033,
-       "ES": 0.031,
        "BY": 0.031,
+       "ES": 0.031,
        "IR": 0.023,
-       "other": 0.305
+       "other": 0.304
       },
       "retentionCurve": {},
       "replays": 0,
@@ -5743,7 +5743,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.95,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707562816592448788?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5784,34 +5784,34 @@
     "clicks": 0,
     "views": 226,
     "follows": 0,
-    "igReelsAvgWatchTime": 2390,
+    "igReelsAvgWatchTime": 2380,
     "igReelsVideoViewTotalTime": 691000,
     "reelsSkipRate": 0,
-    "completionRate": 0.2042,
+    "completionRate": 0.2034,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.014,
-     "forYou": 0.944,
-     "other": 0,
-     "personalProfile": 0.042,
      "search": 0,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.017,
+     "forYou": 0.942,
+     "other": 0,
+     "personalProfile": 0.041
     },
     "audienceTypes": {
      "nonFollower": 0.96,
-     "returnViewer": 0.27,
+     "returnViewer": 0.28,
      "follower": 0.04,
-     "newViewer": 0.73
+     "newViewer": 0.72
     },
     "audienceCountries": {
-     "RU": 0.208,
+     "RU": 0.207,
      "US": 0.138,
      "GB": 0.083,
      "LT": 0.059,
-     "DE": 0.052,
-     "UA": 0.042,
-     "BY": 0.035,
+     "DE": 0.055,
+     "UA": 0.041,
+     "BY": 0.034,
      "SK": 0.031,
      "PL": 0.028,
      "LV": 0.024,
@@ -5825,7 +5825,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 0.88,
-    "lastUpdated": "2026-12-21T11:12:57Z"
+    "lastUpdated": "2026-12-24T12:36:36Z"
    },
    "platforms": [
     {
@@ -5844,34 +5844,34 @@
       "clicks": 0,
       "views": 226,
       "follows": 0,
-      "igReelsAvgWatchTime": 2390,
+      "igReelsAvgWatchTime": 2380,
       "igReelsVideoViewTotalTime": 691000,
       "reelsSkipRate": 0,
-      "completionRate": 0.2042,
+      "completionRate": 0.2034,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.014,
-       "forYou": 0.944,
-       "other": 0,
-       "personalProfile": 0.042,
        "search": 0,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.017,
+       "forYou": 0.942,
+       "other": 0,
+       "personalProfile": 0.041
       },
       "audienceTypes": {
        "nonFollower": 0.96,
-       "returnViewer": 0.27,
+       "returnViewer": 0.28,
        "follower": 0.04,
-       "newViewer": 0.73
+       "newViewer": 0.72
       },
       "audienceCountries": {
-       "RU": 0.208,
+       "RU": 0.207,
        "US": 0.138,
        "GB": 0.083,
        "LT": 0.059,
-       "DE": 0.052,
-       "UA": 0.042,
-       "BY": 0.035,
+       "DE": 0.055,
+       "UA": 0.041,
+       "BY": 0.034,
        "SK": 0.031,
        "PL": 0.028,
        "LV": 0.024,
@@ -5885,7 +5885,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 0.88,
-      "lastUpdated": "2026-12-21T11:12:57Z"
+      "lastUpdated": "2026-12-24T12:36:36Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707562372789046548?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -5967,7 +5967,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.47,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -6027,7 +6027,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.47,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707375559394872596?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6068,35 +6068,35 @@
     "clicks": 0,
     "views": 744,
     "follows": 0,
-    "igReelsAvgWatchTime": 7420,
+    "igReelsAvgWatchTime": 7410,
     "igReelsVideoViewTotalTime": 7101000,
     "reelsSkipRate": 0,
-    "completionRate": 0.627,
+    "completionRate": 0.6273,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "forYou": 0.969,
+     "sound": 0,
+     "follow": 0.004,
+     "forYou": 0.968,
      "other": 0.005,
      "personalProfile": 0.01,
-     "search": 0.013,
-     "sound": 0,
-     "follow": 0.003
+     "search": 0.013
     },
     "audienceTypes": {
+     "nonFollower": 0.98,
      "returnViewer": 0.54,
      "follower": 0.02,
-     "newViewer": 0.46,
-     "nonFollower": 0.98
+     "newViewer": 0.46
     },
     "audienceCountries": {
      "RU": 0.227,
      "US": 0.117,
      "UA": 0.062,
-     "GB": 0.06,
-     "DE": 0.06,
+     "DE": 0.061,
+     "GB": 0.059,
      "LT": 0.039,
-     "NL": 0.033,
      "BY": 0.033,
+     "NL": 0.033,
      "BR": 0.028,
      "PL": 0.025,
      "other": 0.316
@@ -6109,7 +6109,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 0.81,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -6128,35 +6128,35 @@
       "clicks": 0,
       "views": 744,
       "follows": 0,
-      "igReelsAvgWatchTime": 7420,
+      "igReelsAvgWatchTime": 7410,
       "igReelsVideoViewTotalTime": 7101000,
       "reelsSkipRate": 0,
-      "completionRate": 0.627,
+      "completionRate": 0.6273,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "forYou": 0.969,
+       "sound": 0,
+       "follow": 0.004,
+       "forYou": 0.968,
        "other": 0.005,
        "personalProfile": 0.01,
-       "search": 0.013,
-       "sound": 0,
-       "follow": 0.003
+       "search": 0.013
       },
       "audienceTypes": {
+       "nonFollower": 0.98,
        "returnViewer": 0.54,
        "follower": 0.02,
-       "newViewer": 0.46,
-       "nonFollower": 0.98
+       "newViewer": 0.46
       },
       "audienceCountries": {
        "RU": 0.227,
        "US": 0.117,
        "UA": 0.062,
-       "GB": 0.06,
-       "DE": 0.06,
+       "DE": 0.061,
+       "GB": 0.059,
        "LT": 0.039,
-       "NL": 0.033,
        "BY": 0.033,
+       "NL": 0.033,
        "BR": 0.028,
        "PL": 0.025,
        "other": 0.316
@@ -6169,7 +6169,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 0.81,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7707078338359217460?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6217,12 +6217,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "forYou": 0.962,
-     "other": 0,
      "personalProfile": 0.026,
      "search": 0,
      "sound": 0,
-     "follow": 0.012
+     "follow": 0.012,
+     "forYou": 0.962,
+     "other": 0
     },
     "audienceTypes": {
      "follower": 0.02,
@@ -6251,7 +6251,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.7,
-    "lastUpdated": "2026-12-22T11:58:48Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -6277,12 +6277,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "forYou": 0.962,
-       "other": 0,
        "personalProfile": 0.026,
        "search": 0,
        "sound": 0,
-       "follow": 0.012
+       "follow": 0.012,
+       "forYou": 0.962,
+       "other": 0
       },
       "audienceTypes": {
        "follower": 0.02,
@@ -6311,7 +6311,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.7,
-      "lastUpdated": "2026-12-22T11:58:48Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7706426533312761106?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6359,12 +6359,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "forYou": 0.963,
+     "other": 0,
      "personalProfile": 0.026,
      "search": 0,
      "sound": 0,
-     "follow": 0.011,
-     "forYou": 0.963,
-     "other": 0
+     "follow": 0.011
     },
     "audienceTypes": {
      "follower": 0.02,
@@ -6378,8 +6378,8 @@
      "US": 0.111,
      "GB": 0.053,
      "BR": 0.032,
-     "LT": 0.029,
      "DE": 0.029,
+     "LT": 0.029,
      "PL": 0.026,
      "KZ": 0.024,
      "BE": 0.021,
@@ -6393,7 +6393,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 0.31,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -6419,12 +6419,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "forYou": 0.963,
+       "other": 0,
        "personalProfile": 0.026,
        "search": 0,
        "sound": 0,
-       "follow": 0.011,
-       "forYou": 0.963,
-       "other": 0
+       "follow": 0.011
       },
       "audienceTypes": {
        "follower": 0.02,
@@ -6438,8 +6438,8 @@
        "US": 0.111,
        "GB": 0.053,
        "BR": 0.032,
-       "LT": 0.029,
        "DE": 0.029,
+       "LT": 0.029,
        "PL": 0.026,
        "KZ": 0.024,
        "BE": 0.021,
@@ -6453,7 +6453,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 0.31,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7706372841859484935?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6486,7 +6486,7 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 2609,
+    "reach": 2610,
     "likes": 52,
     "comments": 0,
     "shares": 4,
@@ -6495,27 +6495,27 @@
     "views": 2610,
     "follows": 0,
     "igReelsAvgWatchTime": 8980,
-    "igReelsVideoViewTotalTime": 29143000,
+    "igReelsVideoViewTotalTime": 29144000,
     "reelsSkipRate": 0,
-    "completionRate": 0.4818,
+    "completionRate": 0.4817,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
      "follow": 0.004,
      "forYou": 0.988,
      "other": 0.002,
      "personalProfile": 0.005,
-     "search": 0.001
+     "search": 0.001,
+     "sound": 0
     },
     "audienceTypes": {
-     "nonFollower": 1,
      "returnViewer": 0.53,
      "follower": 0,
-     "newViewer": 0.47
+     "newViewer": 0.47,
+     "nonFollower": 1
     },
     "audienceCountries": {
-     "RU": 0.232,
+     "RU": 0.231,
      "UA": 0.204,
      "US": 0.092,
      "BY": 0.057,
@@ -6525,7 +6525,7 @@
      "NL": 0.024,
      "BR": 0.021,
      "KZ": 0.018,
-     "other": 0.227
+     "other": 0.228
     },
     "retentionCurve": {},
     "replays": 0,
@@ -6535,7 +6535,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.18,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -6546,7 +6546,7 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 2609,
+      "reach": 2610,
       "likes": 52,
       "comments": 0,
       "shares": 4,
@@ -6555,27 +6555,27 @@
       "views": 2610,
       "follows": 0,
       "igReelsAvgWatchTime": 8980,
-      "igReelsVideoViewTotalTime": 29143000,
+      "igReelsVideoViewTotalTime": 29144000,
       "reelsSkipRate": 0,
-      "completionRate": 0.4818,
+      "completionRate": 0.4817,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
        "follow": 0.004,
        "forYou": 0.988,
        "other": 0.002,
        "personalProfile": 0.005,
-       "search": 0.001
+       "search": 0.001,
+       "sound": 0
       },
       "audienceTypes": {
-       "nonFollower": 1,
        "returnViewer": 0.53,
        "follower": 0,
-       "newViewer": 0.47
+       "newViewer": 0.47,
+       "nonFollower": 1
       },
       "audienceCountries": {
-       "RU": 0.232,
+       "RU": 0.231,
        "UA": 0.204,
        "US": 0.092,
        "BY": 0.057,
@@ -6585,7 +6585,7 @@
        "NL": 0.024,
        "BR": 0.021,
        "KZ": 0.018,
-       "other": 0.227
+       "other": 0.228
       },
       "retentionCurve": {},
       "replays": 0,
@@ -6595,7 +6595,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.18,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7706318209988840712?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6651,18 +6651,18 @@
      "follow": 0.005
     },
     "audienceTypes": {
+     "follower": 0.01,
      "newViewer": 0.55,
      "nonFollower": 0.99,
-     "returnViewer": 0.45,
-     "follower": 0.01
+     "returnViewer": 0.45
     },
     "audienceCountries": {
      "RU": 0.191,
      "UA": 0.108,
      "US": 0.086,
      "DE": 0.061,
-     "BY": 0.051,
      "GB": 0.051,
+     "BY": 0.051,
      "NL": 0.041,
      "BR": 0.034,
      "PL": 0.032,
@@ -6677,7 +6677,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 1.29,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -6711,18 +6711,18 @@
        "follow": 0.005
       },
       "audienceTypes": {
+       "follower": 0.01,
        "newViewer": 0.55,
        "nonFollower": 0.99,
-       "returnViewer": 0.45,
-       "follower": 0.01
+       "returnViewer": 0.45
       },
       "audienceCountries": {
        "RU": 0.191,
        "UA": 0.108,
        "US": 0.086,
        "DE": 0.061,
-       "BY": 0.051,
        "GB": 0.051,
+       "BY": 0.051,
        "NL": 0.041,
        "BR": 0.034,
        "PL": 0.032,
@@ -6737,7 +6737,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 1.29,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7706216835112291604?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6770,27 +6770,27 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 26488,
-    "likes": 480,
+    "reach": 26668,
+    "likes": 483,
     "comments": 2,
-    "shares": 50,
-    "saves": 12,
+    "shares": 52,
+    "saves": 13,
     "clicks": 0,
-    "views": 26690,
+    "views": 26967,
     "follows": 5,
-    "igReelsAvgWatchTime": 8370,
-    "igReelsVideoViewTotalTime": 300064000,
+    "igReelsAvgWatchTime": 8360,
+    "igReelsVideoViewTotalTime": 301902000,
     "reelsSkipRate": 0,
-    "completionRate": 0.6752,
+    "completionRate": 0.6754,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
      "follow": 0,
      "forYou": 0.994,
      "other": 0.002,
      "personalProfile": 0.003,
-     "search": 0.001
+     "search": 0.001,
+     "sound": 0
     },
     "audienceTypes": {
      "follower": 0,
@@ -6806,10 +6806,10 @@
      "GB": 0.057,
      "DE": 0.056,
      "NL": 0.045,
-     "BR": 0.033,
+     "BR": 0.034,
      "LT": 0.025,
      "ES": 0.023,
-     "other": 0.265
+     "other": 0.264
     },
     "retentionCurve": {},
     "replays": 0,
@@ -6818,8 +6818,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 2.05,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "engagementRate": 2.06,
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -6830,27 +6830,27 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 26488,
-      "likes": 480,
+      "reach": 26668,
+      "likes": 483,
       "comments": 2,
-      "shares": 50,
-      "saves": 12,
+      "shares": 52,
+      "saves": 13,
       "clicks": 0,
-      "views": 26690,
+      "views": 26967,
       "follows": 5,
-      "igReelsAvgWatchTime": 8370,
-      "igReelsVideoViewTotalTime": 300064000,
+      "igReelsAvgWatchTime": 8360,
+      "igReelsVideoViewTotalTime": 301902000,
       "reelsSkipRate": 0,
-      "completionRate": 0.6752,
+      "completionRate": 0.6754,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
        "follow": 0,
        "forYou": 0.994,
        "other": 0.002,
        "personalProfile": 0.003,
-       "search": 0.001
+       "search": 0.001,
+       "sound": 0
       },
       "audienceTypes": {
        "follower": 0,
@@ -6866,10 +6866,10 @@
        "GB": 0.057,
        "DE": 0.056,
        "NL": 0.045,
-       "BR": 0.033,
+       "BR": 0.034,
        "LT": 0.025,
        "ES": 0.023,
-       "other": 0.265
+       "other": 0.264
       },
       "retentionCurve": {},
       "replays": 0,
@@ -6878,8 +6878,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 2.05,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "engagementRate": 2.06,
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7706195820785224980?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -6927,18 +6927,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "follow": 0.001,
      "forYou": 0.98,
      "other": 0.003,
      "personalProfile": 0.015,
      "search": 0.001,
-     "sound": 0,
-     "follow": 0.001
+     "sound": 0
     },
     "audienceTypes": {
+     "follower": 0,
      "newViewer": 0.59,
      "nonFollower": 1,
-     "returnViewer": 0.41,
-     "follower": 0
+     "returnViewer": 0.41
     },
     "audienceCountries": {
      "RU": 0.245,
@@ -6961,7 +6961,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.2,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -6987,18 +6987,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "follow": 0.001,
        "forYou": 0.98,
        "other": 0.003,
        "personalProfile": 0.015,
        "search": 0.001,
-       "sound": 0,
-       "follow": 0.001
+       "sound": 0
       },
       "audienceTypes": {
+       "follower": 0,
        "newViewer": 0.59,
        "nonFollower": 1,
-       "returnViewer": 0.41,
-       "follower": 0
+       "returnViewer": 0.41
       },
       "audienceCountries": {
        "RU": 0.245,
@@ -7021,7 +7021,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.2,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7706156110239091988?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7054,18 +7054,18 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 106178,
-    "likes": 4375,
-    "comments": 17,
-    "shares": 1592,
-    "saves": 297,
+    "reach": 106621,
+    "likes": 4410,
+    "comments": 18,
+    "shares": 1606,
+    "saves": 300,
     "clicks": 0,
-    "views": 106793,
+    "views": 107282,
     "follows": 17,
-    "igReelsAvgWatchTime": 13590,
-    "igReelsVideoViewTotalTime": 1786885000,
+    "igReelsAvgWatchTime": 13580,
+    "igReelsVideoViewTotalTime": 1794184000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5636,
+    "completionRate": 0.5633,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
@@ -7102,8 +7102,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 5.92,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "engagementRate": 5.94,
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -7114,18 +7114,18 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 106178,
-      "likes": 4375,
-      "comments": 17,
-      "shares": 1592,
-      "saves": 297,
+      "reach": 106621,
+      "likes": 4410,
+      "comments": 18,
+      "shares": 1606,
+      "saves": 300,
       "clicks": 0,
-      "views": 106793,
+      "views": 107282,
       "follows": 17,
-      "igReelsAvgWatchTime": 13590,
-      "igReelsVideoViewTotalTime": 1786885000,
+      "igReelsAvgWatchTime": 13580,
+      "igReelsVideoViewTotalTime": 1794184000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5636,
+      "completionRate": 0.5633,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
@@ -7162,8 +7162,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 5.92,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "engagementRate": 5.94,
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705924481604226325?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7196,27 +7196,27 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 11386,
+    "reach": 11405,
     "likes": 622,
     "comments": 3,
     "shares": 217,
     "saves": 75,
     "clicks": 0,
-    "views": 11408,
+    "views": 11434,
     "follows": 2,
-    "igReelsAvgWatchTime": 8740,
-    "igReelsVideoViewTotalTime": 123306000,
+    "igReelsAvgWatchTime": 8730,
+    "igReelsVideoViewTotalTime": 123410000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5524,
+    "completionRate": 0.5521,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "forYou": 0.931,
+     "other": 0.019,
      "personalProfile": 0.012,
      "search": 0.038,
      "sound": 0,
-     "follow": 0,
-     "forYou": 0.931,
-     "other": 0.019
+     "follow": 0
     },
     "audienceTypes": {
      "returnViewer": 0.6,
@@ -7228,14 +7228,14 @@
      "RU": 0.234,
      "UA": 0.165,
      "US": 0.093,
-     "DE": 0.057,
+     "DE": 0.058,
      "GB": 0.053,
      "BY": 0.047,
      "NL": 0.034,
      "KZ": 0.028,
      "BR": 0.027,
      "PL": 0.023,
-     "other": 0.239
+     "other": 0.238
     },
     "retentionCurve": {},
     "replays": 0,
@@ -7244,8 +7244,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 8.05,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "engagementRate": 8.04,
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -7256,27 +7256,27 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 11386,
+      "reach": 11405,
       "likes": 622,
       "comments": 3,
       "shares": 217,
       "saves": 75,
       "clicks": 0,
-      "views": 11408,
+      "views": 11434,
       "follows": 2,
-      "igReelsAvgWatchTime": 8740,
-      "igReelsVideoViewTotalTime": 123306000,
+      "igReelsAvgWatchTime": 8730,
+      "igReelsVideoViewTotalTime": 123410000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5524,
+      "completionRate": 0.5521,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "forYou": 0.931,
+       "other": 0.019,
        "personalProfile": 0.012,
        "search": 0.038,
        "sound": 0,
-       "follow": 0,
-       "forYou": 0.931,
-       "other": 0.019
+       "follow": 0
       },
       "audienceTypes": {
        "returnViewer": 0.6,
@@ -7288,14 +7288,14 @@
        "RU": 0.234,
        "UA": 0.165,
        "US": 0.093,
-       "DE": 0.057,
+       "DE": 0.058,
        "GB": 0.053,
        "BY": 0.047,
        "NL": 0.034,
        "KZ": 0.028,
        "BR": 0.027,
        "PL": 0.023,
-       "other": 0.239
+       "other": 0.238
       },
       "retentionCurve": {},
       "replays": 0,
@@ -7304,8 +7304,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 8.05,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "engagementRate": 8.04,
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705877722848939284?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7344,7 +7344,7 @@
     "shares": 5,
     "saves": 2,
     "clicks": 0,
-    "views": 1040,
+    "views": 1042,
     "follows": 0,
     "igReelsAvgWatchTime": 7280,
     "igReelsVideoViewTotalTime": 8944000,
@@ -7353,18 +7353,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "search": 0.018,
+     "sound": 0,
      "follow": 0.007,
      "forYou": 0.929,
      "other": 0.002,
-     "personalProfile": 0.044,
-     "search": 0.018,
-     "sound": 0
+     "personalProfile": 0.044
     },
     "audienceTypes": {
+     "follower": 0.02,
      "newViewer": 0.4,
      "nonFollower": 0.98,
-     "returnViewer": 0.6,
-     "follower": 0.02
+     "returnViewer": 0.6
     },
     "audienceCountries": {
      "UA": 0.243,
@@ -7387,7 +7387,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.44,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -7404,7 +7404,7 @@
       "shares": 5,
       "saves": 2,
       "clicks": 0,
-      "views": 1040,
+      "views": 1042,
       "follows": 0,
       "igReelsAvgWatchTime": 7280,
       "igReelsVideoViewTotalTime": 8944000,
@@ -7413,18 +7413,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "search": 0.018,
+       "sound": 0,
        "follow": 0.007,
        "forYou": 0.929,
        "other": 0.002,
-       "personalProfile": 0.044,
-       "search": 0.018,
-       "sound": 0
+       "personalProfile": 0.044
       },
       "audienceTypes": {
+       "follower": 0.02,
        "newViewer": 0.4,
        "nonFollower": 0.98,
-       "returnViewer": 0.6,
-       "follower": 0.02
+       "returnViewer": 0.6
       },
       "audienceCountries": {
        "UA": 0.243,
@@ -7447,7 +7447,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.44,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705854862755482900?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7486,21 +7486,21 @@
     "shares": 1,
     "saves": 2,
     "clicks": 0,
-    "views": 551,
+    "views": 552,
     "follows": 1,
-    "igReelsAvgWatchTime": 6170,
+    "igReelsAvgWatchTime": 6160,
     "igReelsVideoViewTotalTime": 4266000,
     "reelsSkipRate": 0,
-    "completionRate": 0.3459,
+    "completionRate": 0.3454,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "forYou": 0.938,
-     "other": 0.001,
-     "personalProfile": 0.054,
-     "search": 0,
      "sound": 0,
-     "follow": 0.007
+     "follow": 0.007,
+     "forYou": 0.937,
+     "other": 0.001,
+     "personalProfile": 0.055,
+     "search": 0
     },
     "audienceTypes": {
      "nonFollower": 0.97,
@@ -7514,12 +7514,12 @@
      "US": 0.084,
      "DE": 0.058,
      "PL": 0.039,
-     "GB": 0.03,
+     "GB": 0.032,
      "NL": 0.027,
      "BR": 0.026,
-     "BY": 0.022,
      "LT": 0.022,
-     "other": 0.247
+     "BY": 0.022,
+     "other": 0.245
     },
     "retentionCurve": {},
     "replays": 0,
@@ -7529,7 +7529,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 3.45,
-    "lastUpdated": "2026-12-22T02:31:21Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -7546,21 +7546,21 @@
       "shares": 1,
       "saves": 2,
       "clicks": 0,
-      "views": 551,
+      "views": 552,
       "follows": 1,
-      "igReelsAvgWatchTime": 6170,
+      "igReelsAvgWatchTime": 6160,
       "igReelsVideoViewTotalTime": 4266000,
       "reelsSkipRate": 0,
-      "completionRate": 0.3459,
+      "completionRate": 0.3454,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "forYou": 0.938,
-       "other": 0.001,
-       "personalProfile": 0.054,
-       "search": 0,
        "sound": 0,
-       "follow": 0.007
+       "follow": 0.007,
+       "forYou": 0.937,
+       "other": 0.001,
+       "personalProfile": 0.055,
+       "search": 0
       },
       "audienceTypes": {
        "nonFollower": 0.97,
@@ -7574,12 +7574,12 @@
        "US": 0.084,
        "DE": 0.058,
        "PL": 0.039,
-       "GB": 0.03,
+       "GB": 0.032,
        "NL": 0.027,
        "BR": 0.026,
-       "BY": 0.022,
        "LT": 0.022,
-       "other": 0.247
+       "BY": 0.022,
+       "other": 0.245
       },
       "retentionCurve": {},
       "replays": 0,
@@ -7589,7 +7589,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 3.45,
-      "lastUpdated": "2026-12-22T02:31:21Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705831634595040513?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7630,19 +7630,19 @@
     "clicks": 0,
     "views": 5551,
     "follows": 1,
-    "igReelsAvgWatchTime": 8960,
+    "igReelsAvgWatchTime": 8950,
     "igReelsVideoViewTotalTime": 61019000,
     "reelsSkipRate": 0,
     "completionRate": 0.672,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.001,
-     "forYou": 0.988,
      "other": 0.001,
-     "personalProfile": 0.007,
+     "personalProfile": 0.008,
      "search": 0.003,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.001,
+     "forYou": 0.987
     },
     "audienceTypes": {
      "newViewer": 0.78,
@@ -7652,16 +7652,16 @@
     },
     "audienceCountries": {
      "RU": 0.226,
-     "UA": 0.16,
+     "UA": 0.161,
      "US": 0.092,
      "DE": 0.057,
      "BY": 0.054,
      "GB": 0.043,
      "NL": 0.036,
      "PL": 0.028,
-     "KZ": 0.023,
      "BR": 0.023,
-     "other": 0.258
+     "KZ": 0.023,
+     "other": 0.257
     },
     "retentionCurve": {},
     "replays": 0,
@@ -7671,7 +7671,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 3.21,
-    "lastUpdated": "2026-12-21T18:40:58Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -7690,19 +7690,19 @@
       "clicks": 0,
       "views": 5551,
       "follows": 1,
-      "igReelsAvgWatchTime": 8960,
+      "igReelsAvgWatchTime": 8950,
       "igReelsVideoViewTotalTime": 61019000,
       "reelsSkipRate": 0,
       "completionRate": 0.672,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.001,
-       "forYou": 0.988,
        "other": 0.001,
-       "personalProfile": 0.007,
+       "personalProfile": 0.008,
        "search": 0.003,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.001,
+       "forYou": 0.987
       },
       "audienceTypes": {
        "newViewer": 0.78,
@@ -7712,16 +7712,16 @@
       },
       "audienceCountries": {
        "RU": 0.226,
-       "UA": 0.16,
+       "UA": 0.161,
        "US": 0.092,
        "DE": 0.057,
        "BY": 0.054,
        "GB": 0.043,
        "NL": 0.036,
        "PL": 0.028,
-       "KZ": 0.023,
        "BR": 0.023,
-       "other": 0.258
+       "KZ": 0.023,
+       "other": 0.257
       },
       "retentionCurve": {},
       "replays": 0,
@@ -7731,7 +7731,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 3.21,
-      "lastUpdated": "2026-12-21T18:40:58Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705661554129177876?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7779,12 +7779,12 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "other": 0.004,
+     "personalProfile": 0.005,
      "search": 0.001,
      "sound": 0,
      "follow": 0.001,
-     "forYou": 0.989,
-     "other": 0.004,
-     "personalProfile": 0.005
+     "forYou": 0.989
     },
     "audienceTypes": {
      "follower": 0,
@@ -7797,8 +7797,8 @@
      "UA": 0.197,
      "US": 0.096,
      "BY": 0.064,
-     "DE": 0.042,
      "GB": 0.042,
+     "DE": 0.042,
      "KZ": 0.039,
      "NL": 0.03,
      "PL": 0.025,
@@ -7813,7 +7813,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 3.1,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -7839,12 +7839,12 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "other": 0.004,
+       "personalProfile": 0.005,
        "search": 0.001,
        "sound": 0,
        "follow": 0.001,
-       "forYou": 0.989,
-       "other": 0.004,
-       "personalProfile": 0.005
+       "forYou": 0.989
       },
       "audienceTypes": {
        "follower": 0,
@@ -7857,8 +7857,8 @@
        "UA": 0.197,
        "US": 0.096,
        "BY": 0.064,
-       "DE": 0.042,
        "GB": 0.042,
+       "DE": 0.042,
        "KZ": 0.039,
        "NL": 0.03,
        "PL": 0.025,
@@ -7873,7 +7873,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 3.1,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705606519815015681?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -7929,10 +7929,10 @@
      "sound": 0
     },
     "audienceTypes": {
+     "follower": 0.01,
      "newViewer": 0.5,
      "nonFollower": 0.99,
-     "returnViewer": 0.5,
-     "follower": 0.01
+     "returnViewer": 0.5
     },
     "audienceCountries": {
      "UA": 0.34,
@@ -7955,7 +7955,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 8.76,
-    "lastUpdated": "2026-12-22T11:58:48Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -7989,10 +7989,10 @@
        "sound": 0
       },
       "audienceTypes": {
+       "follower": 0.01,
        "newViewer": 0.5,
        "nonFollower": 0.99,
-       "returnViewer": 0.5,
-       "follower": 0.01
+       "returnViewer": 0.5
       },
       "audienceCountries": {
        "UA": 0.34,
@@ -8015,7 +8015,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 8.76,
-      "lastUpdated": "2026-12-22T11:58:48Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705429844737330453?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8063,18 +8063,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "sound": 0,
+     "follow": 0,
      "forYou": 0.807,
      "other": 0.029,
      "personalProfile": 0.164,
-     "search": 0,
-     "sound": 0,
-     "follow": 0
+     "search": 0
     },
     "audienceTypes": {
-     "nonFollower": 0.99,
-     "returnViewer": 0.46,
      "follower": 0.01,
-     "newViewer": 0.54
+     "newViewer": 0.54,
+     "nonFollower": 0.99,
+     "returnViewer": 0.46
     },
     "audienceCountries": {
      "UA": 0.37,
@@ -8097,7 +8097,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 6.1,
-    "lastUpdated": "2026-12-22T11:58:48Z"
+    "lastUpdated": "2026-12-24T20:35:26Z"
    },
    "platforms": [
     {
@@ -8123,18 +8123,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "sound": 0,
+       "follow": 0,
        "forYou": 0.807,
        "other": 0.029,
        "personalProfile": 0.164,
-       "search": 0,
-       "sound": 0,
-       "follow": 0
+       "search": 0
       },
       "audienceTypes": {
-       "nonFollower": 0.99,
-       "returnViewer": 0.46,
        "follower": 0.01,
-       "newViewer": 0.54
+       "newViewer": 0.54,
+       "nonFollower": 0.99,
+       "returnViewer": 0.46
       },
       "audienceCountries": {
        "UA": 0.37,
@@ -8157,7 +8157,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 6.1,
-      "lastUpdated": "2026-12-22T11:58:48Z"
+      "lastUpdated": "2026-12-24T20:35:26Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705376574895443221?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8190,33 +8190,33 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 77771,
-    "likes": 5878,
-    "comments": 183,
-    "shares": 1890,
-    "saves": 696,
+    "reach": 78083,
+    "likes": 5906,
+    "comments": 186,
+    "shares": 1901,
+    "saves": 700,
     "clicks": 0,
-    "views": 78214,
+    "views": 78558,
     "follows": 57,
-    "igReelsAvgWatchTime": 11290,
-    "igReelsVideoViewTotalTime": 1101541000,
+    "igReelsAvgWatchTime": 11270,
+    "igReelsVideoViewTotalTime": 1105580000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5297,
+    "completionRate": 0.5295,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0,
-     "forYou": 0.931,
-     "other": 0.026,
      "personalProfile": 0.026,
      "search": 0.017,
-     "sound": 0
+     "sound": 0,
+     "follow": 0,
+     "forYou": 0.931,
+     "other": 0.026
     },
     "audienceTypes": {
+     "newViewer": 0.72,
      "nonFollower": 1,
      "returnViewer": 0.28,
-     "follower": 0,
-     "newViewer": 0.72
+     "follower": 0
     },
     "audienceCountries": {
      "RU": 0.282,
@@ -8238,8 +8238,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 11.12,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "engagementRate": 11.13,
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -8250,33 +8250,33 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 77771,
-      "likes": 5878,
-      "comments": 183,
-      "shares": 1890,
-      "saves": 696,
+      "reach": 78083,
+      "likes": 5906,
+      "comments": 186,
+      "shares": 1901,
+      "saves": 700,
       "clicks": 0,
-      "views": 78214,
+      "views": 78558,
       "follows": 57,
-      "igReelsAvgWatchTime": 11290,
-      "igReelsVideoViewTotalTime": 1101541000,
+      "igReelsAvgWatchTime": 11270,
+      "igReelsVideoViewTotalTime": 1105580000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5297,
+      "completionRate": 0.5295,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0,
-       "forYou": 0.931,
-       "other": 0.026,
        "personalProfile": 0.026,
        "search": 0.017,
-       "sound": 0
+       "sound": 0,
+       "follow": 0,
+       "forYou": 0.931,
+       "other": 0.026
       },
       "audienceTypes": {
+       "newViewer": 0.72,
        "nonFollower": 1,
        "returnViewer": 0.28,
-       "follower": 0,
-       "newViewer": 0.72
+       "follower": 0
       },
       "audienceCountries": {
        "RU": 0.282,
@@ -8298,8 +8298,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 11.12,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "engagementRate": 11.13,
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705123593943846164?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8368,8 +8368,8 @@
      "GB": 0.05,
      "KZ": 0.045,
      "PL": 0.039,
-     "BY": 0.035,
      "SK": 0.035,
+     "BY": 0.035,
      "IR": 0.032,
      "other": 0.291
     },
@@ -8381,7 +8381,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.71,
-    "lastUpdated": "2026-12-23T05:27:33Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -8428,8 +8428,8 @@
        "GB": 0.05,
        "KZ": 0.045,
        "PL": 0.039,
-       "BY": 0.035,
        "SK": 0.035,
+       "BY": 0.035,
        "IR": 0.032,
        "other": 0.291
       },
@@ -8441,7 +8441,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.71,
-      "lastUpdated": "2026-12-23T05:27:33Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7705050925437668628?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8480,7 +8480,7 @@
     "shares": 17,
     "saves": 5,
     "clicks": 0,
-    "views": 2101,
+    "views": 2102,
     "follows": 0,
     "igReelsAvgWatchTime": 8440,
     "igReelsVideoViewTotalTime": 21665000,
@@ -8489,18 +8489,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "follow": 0.002,
-     "forYou": 0.95,
      "other": 0.005,
      "personalProfile": 0.041,
      "search": 0.002,
-     "sound": 0
+     "sound": 0,
+     "follow": 0.002,
+     "forYou": 0.95
     },
     "audienceTypes": {
+     "returnViewer": 0.46,
      "follower": 0.01,
      "newViewer": 0.54,
-     "nonFollower": 0.99,
-     "returnViewer": 0.46
+     "nonFollower": 0.99
     },
     "audienceCountries": {
      "UA": 0.25,
@@ -8510,8 +8510,8 @@
      "GB": 0.048,
      "PL": 0.047,
      "NL": 0.029,
-     "BR": 0.022,
      "BY": 0.022,
+     "BR": 0.022,
      "SK": 0.021,
      "other": 0.247
     },
@@ -8523,7 +8523,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 4.9,
-    "lastUpdated": "2026-12-24T02:18:49Z"
+    "lastUpdated": "2026-12-25T04:38:11Z"
    },
    "platforms": [
     {
@@ -8540,7 +8540,7 @@
       "shares": 17,
       "saves": 5,
       "clicks": 0,
-      "views": 2101,
+      "views": 2102,
       "follows": 0,
       "igReelsAvgWatchTime": 8440,
       "igReelsVideoViewTotalTime": 21665000,
@@ -8549,18 +8549,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "follow": 0.002,
-       "forYou": 0.95,
        "other": 0.005,
        "personalProfile": 0.041,
        "search": 0.002,
-       "sound": 0
+       "sound": 0,
+       "follow": 0.002,
+       "forYou": 0.95
       },
       "audienceTypes": {
+       "returnViewer": 0.46,
        "follower": 0.01,
        "newViewer": 0.54,
-       "nonFollower": 0.99,
-       "returnViewer": 0.46
+       "nonFollower": 0.99
       },
       "audienceCountries": {
        "UA": 0.25,
@@ -8570,8 +8570,8 @@
        "GB": 0.048,
        "PL": 0.047,
        "NL": 0.029,
-       "BR": 0.022,
        "BY": 0.022,
+       "BR": 0.022,
        "SK": 0.021,
        "other": 0.247
       },
@@ -8583,7 +8583,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 4.9,
-      "lastUpdated": "2026-12-24T02:18:49Z"
+      "lastUpdated": "2026-12-25T04:38:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7704982175795383573?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8616,27 +8616,27 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 46068,
-    "likes": 4909,
-    "comments": 63,
-    "shares": 2078,
-    "saves": 750,
+    "reach": 46540,
+    "likes": 4979,
+    "comments": 64,
+    "shares": 2101,
+    "saves": 767,
     "clicks": 0,
-    "views": 46779,
+    "views": 47289,
     "follows": 54,
-    "igReelsAvgWatchTime": 8120,
-    "igReelsVideoViewTotalTime": 542340000,
+    "igReelsAvgWatchTime": 8110,
+    "igReelsVideoViewTotalTime": 548074000,
     "reelsSkipRate": 0,
-    "completionRate": 0.4238,
+    "completionRate": 0.4236,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
-     "follow": 0,
      "forYou": 0.923,
      "other": 0.034,
      "personalProfile": 0.038,
-     "search": 0.005
+     "search": 0.005,
+     "sound": 0,
+     "follow": 0
     },
     "audienceTypes": {
      "follower": 0,
@@ -8645,17 +8645,17 @@
      "returnViewer": 0.35
     },
     "audienceCountries": {
-     "RU": 0.222,
-     "UA": 0.182,
+     "RU": 0.223,
+     "UA": 0.181,
      "US": 0.098,
-     "BY": 0.054,
+     "BY": 0.053,
      "DE": 0.05,
      "GB": 0.049,
      "KZ": 0.037,
+     "BR": 0.03,
      "NL": 0.029,
-     "BR": 0.029,
-     "PL": 0.021,
-     "other": 0.229
+     "PL": 0.02,
+     "other": 0.23
     },
     "retentionCurve": {},
     "replays": 0,
@@ -8664,8 +8664,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 16.93,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "engagementRate": 17,
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -8676,27 +8676,27 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 46068,
-      "likes": 4909,
-      "comments": 63,
-      "shares": 2078,
-      "saves": 750,
+      "reach": 46540,
+      "likes": 4979,
+      "comments": 64,
+      "shares": 2101,
+      "saves": 767,
       "clicks": 0,
-      "views": 46779,
+      "views": 47289,
       "follows": 54,
-      "igReelsAvgWatchTime": 8120,
-      "igReelsVideoViewTotalTime": 542340000,
+      "igReelsAvgWatchTime": 8110,
+      "igReelsVideoViewTotalTime": 548074000,
       "reelsSkipRate": 0,
-      "completionRate": 0.4238,
+      "completionRate": 0.4236,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
-       "follow": 0,
        "forYou": 0.923,
        "other": 0.034,
        "personalProfile": 0.038,
-       "search": 0.005
+       "search": 0.005,
+       "sound": 0,
+       "follow": 0
       },
       "audienceTypes": {
        "follower": 0,
@@ -8705,17 +8705,17 @@
        "returnViewer": 0.35
       },
       "audienceCountries": {
-       "RU": 0.222,
-       "UA": 0.182,
+       "RU": 0.223,
+       "UA": 0.181,
        "US": 0.098,
-       "BY": 0.054,
+       "BY": 0.053,
        "DE": 0.05,
        "GB": 0.049,
        "KZ": 0.037,
+       "BR": 0.03,
        "NL": 0.029,
-       "BR": 0.029,
-       "PL": 0.021,
-       "other": 0.229
+       "PL": 0.02,
+       "other": 0.23
       },
       "retentionCurve": {},
       "replays": 0,
@@ -8724,8 +8724,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 16.93,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "engagementRate": 17,
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7704704923107200277?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8758,36 +8758,36 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 40555,
-    "likes": 2280,
+    "reach": 41150,
+    "likes": 2311,
     "comments": 35,
-    "shares": 285,
-    "saves": 149,
+    "shares": 287,
+    "saves": 150,
     "clicks": 0,
-    "views": 41201,
+    "views": 41550,
     "follows": 12,
-    "igReelsAvgWatchTime": 7260,
-    "igReelsVideoViewTotalTime": 388163000,
+    "igReelsAvgWatchTime": 7250,
+    "igReelsVideoViewTotalTime": 394547000,
     "reelsSkipRate": 0,
     "completionRate": 0.5871,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
-     "sound": 0,
      "follow": 0,
      "forYou": 0.974,
      "other": 0.007,
      "personalProfile": 0.013,
-     "search": 0.006
+     "search": 0.006,
+     "sound": 0
     },
     "audienceTypes": {
+     "returnViewer": 0.24,
      "follower": 0,
      "newViewer": 0.76,
-     "nonFollower": 1,
-     "returnViewer": 0.24
+     "nonFollower": 1
     },
     "audienceCountries": {
-     "RU": 0.254,
+     "RU": 0.253,
      "UA": 0.145,
      "US": 0.103,
      "GB": 0.052,
@@ -8797,7 +8797,7 @@
      "NL": 0.032,
      "BR": 0.028,
      "LT": 0.02,
-     "other": 0.233
+     "other": 0.234
     },
     "retentionCurve": {},
     "replays": 0,
@@ -8806,8 +8806,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 6.78,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "engagementRate": 6.76,
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -8818,36 +8818,36 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 40555,
-      "likes": 2280,
+      "reach": 41150,
+      "likes": 2311,
       "comments": 35,
-      "shares": 285,
-      "saves": 149,
+      "shares": 287,
+      "saves": 150,
       "clicks": 0,
-      "views": 41201,
+      "views": 41550,
       "follows": 12,
-      "igReelsAvgWatchTime": 7260,
-      "igReelsVideoViewTotalTime": 388163000,
+      "igReelsAvgWatchTime": 7250,
+      "igReelsVideoViewTotalTime": 394547000,
       "reelsSkipRate": 0,
       "completionRate": 0.5871,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
-       "sound": 0,
        "follow": 0,
        "forYou": 0.974,
        "other": 0.007,
        "personalProfile": 0.013,
-       "search": 0.006
+       "search": 0.006,
+       "sound": 0
       },
       "audienceTypes": {
+       "returnViewer": 0.24,
        "follower": 0,
        "newViewer": 0.76,
-       "nonFollower": 1,
-       "returnViewer": 0.24
+       "nonFollower": 1
       },
       "audienceCountries": {
-       "RU": 0.254,
+       "RU": 0.253,
        "UA": 0.145,
        "US": 0.103,
        "GB": 0.052,
@@ -8857,7 +8857,7 @@
        "NL": 0.032,
        "BR": 0.028,
        "LT": 0.02,
-       "other": 0.233
+       "other": 0.234
       },
       "retentionCurve": {},
       "replays": 0,
@@ -8866,8 +8866,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 6.78,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "engagementRate": 6.76,
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7704615795690589461?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -8900,27 +8900,27 @@
    "status": "published",
    "analytics": {
     "impressions": 0,
-    "reach": 83044,
-    "likes": 7084,
+    "reach": 83374,
+    "likes": 7098,
     "comments": 42,
-    "shares": 3037,
-    "saves": 665,
+    "shares": 3040,
+    "saves": 669,
     "clicks": 0,
-    "views": 83504,
+    "views": 83609,
     "follows": 50,
-    "igReelsAvgWatchTime": 10020,
-    "igReelsVideoViewTotalTime": 1035719000,
+    "igReelsAvgWatchTime": 10010,
+    "igReelsVideoViewTotalTime": 1039988000,
     "reelsSkipRate": 0,
-    "completionRate": 0.5606,
+    "completionRate": 0.5607,
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "other": 0.029,
+     "personalProfile": 0.024,
      "search": 0.006,
      "sound": 0,
      "follow": 0,
-     "forYou": 0.941,
-     "other": 0.029,
-     "personalProfile": 0.024
+     "forYou": 0.941
     },
     "audienceTypes": {
      "follower": 0,
@@ -8929,8 +8929,8 @@
      "returnViewer": 0.14
     },
     "audienceCountries": {
-     "UA": 0.373,
-     "RU": 0.16,
+     "UA": 0.372,
+     "RU": 0.161,
      "US": 0.062,
      "BY": 0.049,
      "DE": 0.041,
@@ -8948,8 +8948,8 @@
     "totalLikes": null,
     "totalComments": null,
     "videoDurationSeconds": 0,
-    "engagementRate": 13.04,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "engagementRate": 13.01,
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -8960,27 +8960,27 @@
      "accountUsername": "dnevnik_nekodera",
      "analytics": {
       "impressions": 0,
-      "reach": 83044,
-      "likes": 7084,
+      "reach": 83374,
+      "likes": 7098,
       "comments": 42,
-      "shares": 3037,
-      "saves": 665,
+      "shares": 3040,
+      "saves": 669,
       "clicks": 0,
-      "views": 83504,
+      "views": 83609,
       "follows": 50,
-      "igReelsAvgWatchTime": 10020,
-      "igReelsVideoViewTotalTime": 1035719000,
+      "igReelsAvgWatchTime": 10010,
+      "igReelsVideoViewTotalTime": 1039988000,
       "reelsSkipRate": 0,
-      "completionRate": 0.5606,
+      "completionRate": 0.5607,
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "other": 0.029,
+       "personalProfile": 0.024,
        "search": 0.006,
        "sound": 0,
        "follow": 0,
-       "forYou": 0.941,
-       "other": 0.029,
-       "personalProfile": 0.024
+       "forYou": 0.941
       },
       "audienceTypes": {
        "follower": 0,
@@ -8989,8 +8989,8 @@
        "returnViewer": 0.14
       },
       "audienceCountries": {
-       "UA": 0.373,
-       "RU": 0.16,
+       "UA": 0.372,
+       "RU": 0.161,
        "US": 0.062,
        "BY": 0.049,
        "DE": 0.041,
@@ -9008,8 +9008,8 @@
       "totalLikes": null,
       "totalComments": null,
       "videoDurationSeconds": 0,
-      "engagementRate": 13.04,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "engagementRate": 13.01,
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7704353314850426132?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -9057,18 +9057,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "search": 0.025,
      "sound": 0,
      "follow": 0.004,
      "forYou": 0.91,
      "other": 0,
-     "personalProfile": 0.061,
-     "search": 0.025
+     "personalProfile": 0.061
     },
     "audienceTypes": {
-     "returnViewer": 0.12,
      "follower": 0.01,
      "newViewer": 0.88,
-     "nonFollower": 0.99
+     "nonFollower": 0.99,
+     "returnViewer": 0.12
     },
     "audienceCountries": {
      "UA": 0.619,
@@ -9091,7 +9091,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 2.49,
-    "lastUpdated": "2026-12-24T06:18:08Z"
+    "lastUpdated": "2026-12-25T08:40:11Z"
    },
    "platforms": [
     {
@@ -9117,18 +9117,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "search": 0.025,
        "sound": 0,
        "follow": 0.004,
        "forYou": 0.91,
        "other": 0,
-       "personalProfile": 0.061,
-       "search": 0.025
+       "personalProfile": 0.061
       },
       "audienceTypes": {
-       "returnViewer": 0.12,
        "follower": 0.01,
        "newViewer": 0.88,
-       "nonFollower": 0.99
+       "nonFollower": 0.99,
+       "returnViewer": 0.12
       },
       "audienceCountries": {
        "UA": 0.619,
@@ -9151,7 +9151,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 2.49,
-      "lastUpdated": "2026-12-24T06:18:08Z"
+      "lastUpdated": "2026-12-25T08:40:11Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7704253696418565396?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -9199,18 +9199,18 @@
     "profileViews": 0,
     "websiteClicks": 0,
     "impressionSources": {
+     "personalProfile": 0.044,
      "search": 0.013,
      "sound": 0,
      "follow": 0.003,
      "forYou": 0.926,
-     "other": 0.014,
-     "personalProfile": 0.044
+     "other": 0.014
     },
     "audienceTypes": {
-     "nonFollower": 1,
      "returnViewer": 0.09,
      "follower": 0,
-     "newViewer": 0.91
+     "newViewer": 0.91,
+     "nonFollower": 1
     },
     "audienceCountries": {
      "UA": 0.603,
@@ -9218,8 +9218,8 @@
      "US": 0.038,
      "DE": 0.037,
      "PL": 0.035,
-     "SK": 0.026,
      "GB": 0.026,
+     "SK": 0.026,
      "BY": 0.021,
      "NL": 0.012,
      "CZ": 0.012,
@@ -9233,7 +9233,7 @@
     "totalComments": null,
     "videoDurationSeconds": 0,
     "engagementRate": 5.19,
-    "lastUpdated": "2026-12-23T12:52:29Z"
+    "lastUpdated": "2026-12-24T16:35:45Z"
    },
    "platforms": [
     {
@@ -9259,18 +9259,18 @@
       "profileViews": 0,
       "websiteClicks": 0,
       "impressionSources": {
+       "personalProfile": 0.044,
        "search": 0.013,
        "sound": 0,
        "follow": 0.003,
        "forYou": 0.926,
-       "other": 0.014,
-       "personalProfile": 0.044
+       "other": 0.014
       },
       "audienceTypes": {
-       "nonFollower": 1,
        "returnViewer": 0.09,
        "follower": 0,
-       "newViewer": 0.91
+       "newViewer": 0.91,
+       "nonFollower": 1
       },
       "audienceCountries": {
        "UA": 0.603,
@@ -9278,8 +9278,8 @@
        "US": 0.038,
        "DE": 0.037,
        "PL": 0.035,
-       "SK": 0.026,
        "GB": 0.026,
+       "SK": 0.026,
        "BY": 0.021,
        "NL": 0.012,
        "CZ": 0.012,
@@ -9293,7 +9293,7 @@
       "totalComments": null,
       "videoDurationSeconds": 0,
       "engagementRate": 5.19,
-      "lastUpdated": "2026-12-23T12:52:29Z"
+      "lastUpdated": "2026-12-24T16:35:45Z"
      },
      "syncStatus": "synced",
      "platformPostUrl": "https://www.tiktok.com/@dnevnik_nekodera/video/7703996378053168404?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
